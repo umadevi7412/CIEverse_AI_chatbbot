@@ -1,0 +1,421 @@
+[
+  {
+    "name": "Logy.AI",
+    "description": "AI-driven oral health startup. Partnered with Colgate-Palmolive (Colgate Nigeria) to launch the world's biggest Oral Health AI initiative. Uses proprietary AI models to give quick analysis of oral health using smartphone images. Launched AI WhatsApp bot 'My Tooth Doc' aiming to improve oral health of 20 Million+ Nigerians. Brings value-based homecare with AI and digital health.",
+    "sector": "HealthTech / AI / Digital Health",
+    "founders": [],
+    "website": "https://logy.ai/",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "partnership": "Colgate-Palmolive (Colgate Nigeria)",
+      "initiative": "World's biggest Oral Health AI initiative on World Oral Health Day",
+      "product": "AI WhatsApp bot 'My Tooth Doc'"
+    }
+  },
+  {
+    "name": "Saukhyam (Amrita SeRVe Reusable Pad)",
+    "description": "Social impact startup making reusable menstrual pads from banana fibre (agro-waste). First in the world to make such pads. Founded by Anju Bisht (known as pad-woman of India), a native of Kollam city in Kerala. Honoured by NITI Aayog as part of 75 Women Transforming India (WTI).",
+    "sector": "Social Impact / Sustainability / Women's Health",
+    "founders": ["Anju Bisht"],
+    "website": "",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "recognition": "Honoured by NITI Aayog - Women Transforming India (WTI)",
+      "innovation": "First in the world to make reusable menstrual pads from banana fibre",
+      "location": "Kollam, Kerala"
+    }
+  },
+  {
+    "name": "Bolt.Earth",
+    "description": "Provider of electric vehicle (EV) charging hardware, software, and support services. One of the notable and well-funded startups from CIE IIITH portfolio.",
+    "sector": "Electric Vehicles / CleanTech / IoT",
+    "founders": [],
+    "website": "https://bolt.earth/",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "focus": "EV charging infrastructure"
+    }
+  },
+  {
+    "name": "Vaave",
+    "description": "Platform for alumni management and engagement. Provides tools for institutions and organizations to manage and engage their alumni networks effectively.",
+    "sector": "EdTech / SaaS / Alumni Management",
+    "founders": [],
+    "website": "https://vaave.com/",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "NextMeet",
+    "description": "Platform focused on Metaverse solutions for virtual interactions. Provides immersive virtual meeting and collaboration spaces using XR/Metaverse technology.",
+    "sector": "Metaverse / XR / Virtual Collaboration",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio / Avishkar",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "DaveAI",
+    "description": "AI-driven sales augmentation platform. Uses artificial intelligence to create personalized, interactive experiences for customers in sales and marketing contexts.",
+    "sector": "AI / SaaS / Sales Tech",
+    "founders": [],
+    "website": "https://www.dave.ai/",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "also_known_as": "Nicheai.com"
+    }
+  },
+  {
+    "name": "Nicheai.com",
+    "description": "AI-powered platform for personalized customer engagement. Notable investment within CIE's deep tech portfolio. Related to DaveAI.",
+    "sector": "AI / Deep Tech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Deep Tech Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "SETU Software Systems",
+    "description": "One of the first startups incubated at CIE IIITH. Founded by a PhD scholar from IIIT Hyderabad. Pioneer in the CIE ecosystem.",
+    "sector": "Software / Technology",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Graduated",
+    "program": "CIE Portfolio (Early Incubatee)",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "note": "One of the first startups incubated at CIE since 2008"
+    }
+  },
+  {
+    "name": "PhysioFLEPS",
+    "description": "Student-led venture from IIIT Hyderabad's 2022 graduating batch. Part of the CIE incubation ecosystem.",
+    "sector": "HealthTech / Physiotherapy",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Idea/Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "origin": "IIIT Hyderabad 2022 graduating batch"
+    }
+  },
+  {
+    "name": "Marut Drones",
+    "description": "Prominent drone technology provider. Develops drones for various applications including agriculture, surveillance, and delivery. One of the top Hyderabad-based drone startups.",
+    "sector": "Drone Technology / AgriTech / Defence",
+    "founders": [],
+    "website": "https://marutdrones.com/",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Hirex.ai",
+    "description": "No-code AI platform for voice-based automated interviews. Helps companies automate their hiring process using AI-powered voice interview technology.",
+    "sector": "AI / HRTech / Recruitment",
+    "founders": [],
+    "website": "https://hirex.ai/",
+    "logo_url": "",
+    "stage": "Build/Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Subtl.ai",
+    "description": "AI-focused startup featured among top Hyderabad innovators. Part of the CIE IIITH deep tech ecosystem.",
+    "sector": "AI / Deep Tech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Boltzmann Labs",
+    "description": "Active in the drug discovery industry. Uses computational methods and AI for accelerating drug discovery processes.",
+    "sector": "AI / Drug Discovery / BioTech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build/Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Cloudworx",
+    "description": "Platform for 3D/VR development. Received seed funding through CIE incubation programs.",
+    "sector": "VR / 3D Technology / XR",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "funding": "Received seed funding"
+    }
+  },
+  {
+    "name": "Automaxis",
+    "description": "Startup focused on simplifying cross-border trade. Flagship platforms FDP Connect™ and eCO leverage AI and blockchain to streamline freight, document, and payment transactions. Digitizes the Bill of Lading and facilitates electronic certificates of origin for chambers of commerce.",
+    "sector": "Trade Tech / AI / Blockchain / Logistics",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Growth",
+    "program": "CIE Portfolio / Startup Spotlight",
+    "source_url": "https://cie.iiit.ac.in/transforming-cross-border-trade-the-journey-of-automaxis/",
+    "additional_info": {
+      "products": ["FDP Connect™", "eCO"],
+      "technologies": ["AI", "Blockchain"],
+      "focus": "Cross-border trade digitization, Bill of Lading, electronic certificates of origin"
+    }
+  },
+  {
+    "name": "amPICQ",
+    "description": "Deep-tech startup addressing cybersecurity threats posed by quantum computing. Specializes in quantum-safe photonic integrated circuit-based Quantum Key Distribution (QKD) and Quantum Random Number Generator (QRNG) solutions. Securing the quantum future with photonic cryptography.",
+    "sector": "Quantum Computing / Cybersecurity / Deep Tech / Photonics",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio / Startup Spotlight",
+    "source_url": "https://cie.iiit.ac.in/ampicq-securing-the-quantum-future-with-photonic-cryptography/",
+    "additional_info": {
+      "technologies": ["Quantum Key Distribution (QKD)", "Quantum Random Number Generator (QRNG)", "Photonic Integrated Circuits"],
+      "focus": "Quantum-safe cybersecurity"
+    }
+  },
+  {
+    "name": "Unnayan Defence Technologies",
+    "description": "R&D-heavy venture working in the counter-drone (counter-UAS) sector. Primary innovation is the Antim Astra 40, a handheld 'hard-kill' system designed for single-operator use to neutralize enemy drones. Advancing counter-drone warfare with indigenous innovation.",
+    "sector": "Defence Tech / Counter-Drone / Deep Tech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build/Growth",
+    "program": "CIE Portfolio / Startup Spotlight",
+    "source_url": "https://cie.iiit.ac.in/unnayan-defence-technologies-advancing-counter-drone-warfare-with-indigenous-innovation/",
+    "additional_info": {
+      "product": "Antim Astra 40",
+      "product_description": "Handheld hard-kill system for single-operator counter-drone warfare",
+      "focus": "Counter-UAS / Indigenous defence technology"
+    }
+  },
+  {
+    "name": "Hylenr Technologies",
+    "description": "Focused on clean energy innovation. Developing a Low-Energy Nuclear Reaction (LENR) system. Reactor uses a palladium-coated nickel mesh to fuse hydrogen atoms, aiming to provide a compact, emission-free, and high-efficiency energy solution. Powering the future with cold fusion innovation.",
+    "sector": "Clean Energy / Deep Tech / Nuclear Technology",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio / Startup Spotlight",
+    "source_url": "https://cie.iiit.ac.in/hylenr-technologies-powering-the-future-with-cold-fusion-innovation/",
+    "additional_info": {
+      "technology": "Low-Energy Nuclear Reaction (LENR) / Cold Fusion",
+      "innovation": "Palladium-coated nickel mesh reactor for hydrogen atom fusion",
+      "goal": "Compact, emission-free, high-efficiency energy solution"
+    }
+  },
+  {
+    "name": "Intech Harness",
+    "description": "Technology startup part of CIE IIITH ecosystem. Featured in R&D showcase events.",
+    "sector": "Technology",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio / Avishkar",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Matchday.ai",
+    "description": "AI-powered platform related to sports technology. Part of the CIE IIITH incubation ecosystem.",
+    "sector": "AI / Sports Tech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Vyomik Drones",
+    "description": "Drone technology startup part of CIE IIITH ecosystem. Works on drone-based solutions.",
+    "sector": "Drone Technology / Deep Tech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Seethos",
+    "description": "Technology startup part of CIE IIITH ecosystem. Featured in R&D showcase events.",
+    "sector": "Technology / Deep Tech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Machstatz",
+    "description": "Industrial IoT and AI startup. Provides solutions for manufacturing and industrial operations using IoT sensors and AI analytics.",
+    "sector": "Industrial IoT / AI / Manufacturing",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build/Growth",
+    "program": "CIE Portfolio / Avishkar",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Nexmatics",
+    "description": "Technology startup part of CIE IIITH incubation ecosystem.",
+    "sector": "Technology",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Veramasa IT and Education Consultancy",
+    "description": "IT and education consultancy startup. Part of CIE IIITH incubation ecosystem.",
+    "sector": "EdTech / IT Consulting",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "AlgoUniversity",
+    "description": "Education technology startup focused on algorithms and computer science education. Part of CIE IIITH ecosystem.",
+    "sector": "EdTech / Computer Science Education",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build/Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "GENNEX Electric & IoT Solutions",
+    "description": "Electric and IoT solutions startup. Works on smart electrical and IoT-based solutions. Part of CIE IIITH ecosystem.",
+    "sector": "Electric / IoT / Smart Solutions",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "EmbedSense Solutions",
+    "description": "Embedded systems and sensor solutions startup. Part of CIE IIITH incubation ecosystem.",
+    "sector": "Embedded Systems / IoT / Hardware",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Futurescope Technologies",
+    "description": "Technology startup part of CIE IIITH incubation ecosystem. Focused on future-oriented technology solutions.",
+    "sector": "Technology / Deep Tech",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "PlebC Innovations",
+    "description": "Developing tele-operated robotic ultrasound technology. MedTech startup focused on making ultrasound accessible through robotic tele-operation.",
+    "sector": "MedTech / Robotics / Telemedicine",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio / Ojas MedTech",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {
+      "product": "Tele-operated robotic ultrasound"
+    }
+  },
+  {
+    "name": "eSkindoctor",
+    "description": "Dermatology and HealthTech startup. Provides AI-based skin health analysis and telemedicine solutions for dermatological conditions.",
+    "sector": "HealthTech / Dermatology / AI",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build",
+    "program": "CIE Portfolio / Ojas MedTech",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  },
+  {
+    "name": "Xmachines",
+    "description": "Technology startup part of CIE IIITH ecosystem. Works on advanced machine learning and automation solutions.",
+    "sector": "AI / Machine Learning / Automation",
+    "founders": [],
+    "website": "",
+    "logo_url": "",
+    "stage": "Build/Growth",
+    "program": "CIE Portfolio",
+    "source_url": "https://cie.iiit.ac.in/startup-portfolio/",
+    "additional_info": {}
+  }
+]

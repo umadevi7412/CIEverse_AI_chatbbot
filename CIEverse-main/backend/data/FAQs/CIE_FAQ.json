@@ -1,0 +1,3033 @@
+{
+  "metadata": {
+    "title": "CIE IIIT Hyderabad Combined FAQ Dataset",
+    "sources": [
+      "CIE_IIITH_FAQ_600.docx",
+      "CIE_YouTube_FAQ.docx"
+    ],
+    "total_questions_extracted": 740,
+    "total_categories": 30
+  },
+  "categories": {
+    "Core Facts": [
+      {
+        "question": "What does CIE stand for?",
+        "answer": "CIE stands for the Centre for Innovation & Entrepreneurship, the technology business incubator of IIIT Hyderabad."
+      },
+      {
+        "question": "What is CIE?",
+        "answer": "CIE is the technology business incubator of IIIT Hyderabad, founded in 2008 to translate the institute's research into startups."
+      },
+      {
+        "question": "Which institute does CIE belong to?",
+        "answer": "CIE belongs to the International Institute of Information Technology, Hyderabad (IIIT-H)."
+      },
+      {
+        "question": "When was CIE founded?",
+        "answer": "CIE was founded in 2008."
+      },
+      {
+        "question": "How old is CIE?",
+        "answer": "As of 2026, CIE has been operating for roughly 18 years, having been founded in 2008."
+      },
+      {
+        "question": "When was IIIT Hyderabad founded?",
+        "answer": "IIIT Hyderabad was founded in 1998, making it India's first International Institute of Information Technology."
+      },
+      {
+        "question": "Is IIIT Hyderabad the first IIIT in India?",
+        "answer": "Yes, IIIT Hyderabad, founded in 1998, was India's first International Institute of Information Technology."
+      },
+      {
+        "question": "Who was IIIT Hyderabad's first Director?",
+        "answer": "Prof. Narendra Ahuja served as IIIT Hyderabad's first Director."
+      },
+      {
+        "question": "Who helped found IIIT Hyderabad?",
+        "answer": "IIIT Hyderabad's founding drew support from the Andhra Pradesh government under Chandrababu Naidu and academic leaders including Prof. Raj Reddy."
+      },
+      {
+        "question": "How many students were in IIIT-H's first batch?",
+        "answer": "IIIT Hyderabad's first batch numbered only around 50 students."
+      },
+      {
+        "question": "What was CIE's first startup?",
+        "answer": "CIE's first startup was SETU Software Systems, founded by a PhD scholar at the institute in 2008."
+      },
+      {
+        "question": "What is CIE's mission?",
+        "answer": "CIE's mission is “Fostering Deep-Tech Startups.”"
+      },
+      {
+        "question": "What is CIE's guiding mission statement?",
+        "answer": "CIE's mission statement is simply “Fostering Deep-Tech Startups,” supported by DST, MeitY, BIRAC, NITI Aayog, and FICCI FLO."
+      },
+      {
+        "question": "Which government bodies support CIE's mission?",
+        "answer": "CIE's mission is backed by the Department of Science & Technology (DST), MeitY, BIRAC, NITI Aayog, and FICCI FLO."
+      },
+      {
+        "question": "What is CIE V2.0?",
+        "answer": "CIE V2.0 is the centre's current strategic phase, sharpening its focus on deep-tech startups and research-led venture creation."
+      },
+      {
+        "question": "What is IIIT Hyderabad's institutional vision?",
+        "answer": "IIIT-H's vision is to provide research-based education through a practice–theory–practice model and produce socially conscious, ethical problem-solvers."
+      },
+      {
+        "question": "How big is CIE's facility?",
+        "answer": "CIE occupies roughly 35,000–40,000 square feet on the IIIT-H campus."
+      },
+      {
+        "question": "How many startups can CIE house at once?",
+        "answer": "CIE has the capacity to host 120 or more resident startups simultaneously."
+      },
+      {
+        "question": "Where is CIE located?",
+        "answer": "CIE is located at Vindhya C4, IIIT Hyderabad Campus, Gachibowli, Hyderabad, Telangana – 500032."
+      },
+      {
+        "question": "In which city is CIE based?",
+        "answer": "CIE is based in Hyderabad, in the Gachibowli area, part of the city's IT corridor."
+      },
+      {
+        "question": "Is CIE open to startups outside IIIT-H?",
+        "answer": "Yes — since 2011, CIE has operated as a city-wide incubator, welcoming startups from across Hyderabad, not only those connected to IIIT-H."
+      },
+      {
+        "question": "What are CIE's three incubation verticals?",
+        "answer": "CIE's three verticals are the Deeptech Incubator (2008), the OJAS MedTech Incubator (2018–2019), and the AIC-IIITH Social Tech Incubator (2019)."
+      },
+      {
+        "question": "How many incubation verticals does CIE run?",
+        "answer": "CIE runs three incubation verticals: Deeptech, MedTech (OJAS), and Social Tech (AIC-IIITH)."
+      },
+      {
+        "question": "What describes CIE's overall model?",
+        "answer": "CIE describes itself as a research-led incubator that seeds startups directly from IIIT-H's ongoing academic research."
+      },
+      {
+        "question": "Is CIE considered the largest academic incubator in India?",
+        "answer": "Yes, CIE is widely described as the largest academic incubator in India, based on its facility size and startup capacity."
+      },
+      {
+        "question": "What year did IIIT-H celebrate its 20th anniversary?",
+        "answer": "IIIT Hyderabad celebrated its 20th anniversary in September 2018."
+      },
+      {
+        "question": "How many IIITs exist in India today?",
+        "answer": "There are now more than 34 IIITs across India, though IIIT Hyderabad remains distinct as the original, research-focused institute."
+      },
+      {
+        "question": "Which companies partner with IIIT-H on industry research?",
+        "answer": "IIIT-H maintains strong industry partnerships with Microsoft, Amazon, Google, TCS, and Qualcomm."
+      },
+      {
+        "question": "What outreach program does IIIT-H run for school students?",
+        "answer": "IIIT-H runs an outreach program called STEP for school students."
+      },
+      {
+        "question": "What is CIE's stage-wise founder journey called?",
+        "answer": "CIE structures its support around Idea Stage, Build Stage, and Growth Stage tracks."
+      },
+      {
+        "question": "What functions run alongside CIE's staged tracks?",
+        "answer": "Research Connect, Corporate Innovation, and Academia functions run alongside CIE's Idea/Build/Growth tracks."
+      },
+      {
+        "question": "How many focus tracks does Avishkar Venture Studio run cohorts across?",
+        "answer": "By 2026, CIE was running twin Avishkar Venture Studio cohorts across four focus tracks: Deeptech, MedTech, MediaTech, and Mobility."
+      },
+      {
+        "question": "What kind of curriculum model does IIIT-H use?",
+        "answer": "IIIT-H uses a practice–theory–practice model blending foundational and forward-looking, research-based curriculum."
+      },
+      {
+        "question": "What kind of graduates does IIIT-H aim to produce?",
+        "answer": "IIIT-H aims to produce professionally competent, creative problem-solvers with strong ethics and a caring attitude toward society."
+      },
+      {
+        "question": "What is the Kohli Centre named after, and who funded it?",
+        "answer": "The Kohli Centre on Intelligent Systems (KCIS) was established in 2015 with funding from Tata Consultancy Services (TCS)."
+      },
+      {
+        "question": "What does CIE's Growth Stage track focus on?",
+        "answer": "The Growth Stage track supports startups with product-market fit, focusing on investor introductions, follow-on funding, and deeper corporate partnerships."
+      },
+      {
+        "question": "What does CIE's Build Stage track focus on?",
+        "answer": "The Build Stage track supports founders actively constructing their product, typically entering Avishkar, OJAS, MediaTech, or Mobility cohorts."
+      },
+      {
+        "question": "What does CIE's Idea Stage track focus on?",
+        "answer": "The Idea Stage track supports very early founders with idea validation and MVP development, including CIE's Seeding programme."
+      },
+      {
+        "question": "What does CIE's Research Connect function do?",
+        "answer": "Research Connect pairs startups and founders with relevant ongoing IIIT-H research, faculty expertise, and lab access."
+      },
+      {
+        "question": "What does CIE's Academia function do?",
+        "answer": "The Academia function extends entrepreneurship education and bootcamp-style training to IIIT-H's student and faculty community."
+      }
+    ],
+    "History": [
+      {
+        "question": "What happened at CIE / IIIT-H in 1998?",
+        "answer": "In 1998: IIIT Hyderabad founded — India's first IIIT, under Prof. Narendra Ahuja as first Director."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2008?",
+        "answer": "In 2008: CIE established; first startup SETU Software Systems founded by a PhD scholar."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2009?",
+        "answer": "In 2009: Support secured from Ministry of IT's TIDE scheme; home for “Startup Saturday” community meetups."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2010?",
+        "answer": "In 2010: Hydcubator startup support programme launched."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2011?",
+        "answer": "In 2011: CIE opens as a city-wide incubator, welcoming startups beyond the IIIT-H community."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2012?",
+        "answer": "In 2012: Recognised as a Technology Business Incubator by NSTEDB / DST."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2015?",
+        "answer": "In 2015: Moves into a dedicated 35,000+ sq. ft. incubation facility (120+ startup capacity)."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2018?",
+        "answer": "In 2018: IIIT-H celebrates its 20th anniversary; OJAS MedTech vertical takes shape."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2019?",
+        "answer": "In 2019: OJAS MedTech Bio-NEST formally launched with BIRAC support; AIC-IIITH Social Tech Incubator set up under NITI Aayog's AIM."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2020?",
+        "answer": "In 2020: COVID Hack accelerator with Pernod Ricard India Foundation; continued Avishkar/OJAS cohorts through the pandemic."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2021?",
+        "answer": "In 2021: ₹5 crore DPIIT Startup India Seed Fund award; selection for DST's NIDHI “AI in Mediatech” accelerator with Arka Media Works."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2022?",
+        "answer": "In 2022: MediaTech accelerator launched with Arka Media Works; Meta-supported XR programs introduced."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2024?",
+        "answer": "In 2024: Royal Academy of Engineering (UK) collaboration announced; Avishkar Summer and Winter cohorts run with 190+ and 200+ applicants respectively."
+      },
+      {
+        "question": "What happened at CIE / IIIT-H in 2026?",
+        "answer": "In 2026: “CIE V2.0” — sharpened focus on deep tech and research-led startup creation."
+      },
+      {
+        "question": "When was CIE recognised as a Technology Business Incubator?",
+        "answer": "CIE was formally recognised as a Technology Business Incubator by NSTEDB/DST in 2012."
+      },
+      {
+        "question": "When did CIE move into its current facility?",
+        "answer": "CIE moved into its dedicated 35,000+ sq. ft. facility in 2015."
+      },
+      {
+        "question": "What was Hydcubator?",
+        "answer": "Hydcubator was a dedicated startup support programme launched by CIE in 2010."
+      },
+      {
+        "question": "What is Startup Saturday?",
+        "answer": "Startup Saturday is a recurring community meet-up format for early founders, hosted at CIE since around 2009."
+      },
+      {
+        "question": "When was the OJAS MedTech vertical formally launched?",
+        "answer": "OJAS MedTech Bio-NEST was formally launched in February 2019, supported by BIRAC and the Government of Telangana."
+      },
+      {
+        "question": "When was AIC-IIITH set up?",
+        "answer": "AIC-IIITH, CIE's Social Tech Incubator, was set up in 2019 under NITI Aayog's Atal Innovation Mission."
+      },
+      {
+        "question": "What accelerator did CIE run during the COVID-19 pandemic?",
+        "answer": "CIE ran a COVID Hack accelerator in partnership with the Pernod Ricard India Foundation, announced in May 2020."
+      },
+      {
+        "question": "When did CIE reopen after COVID-19 closures?",
+        "answer": "CIE reopened its physical doors under pandemic safety protocols in July 2020."
+      },
+      {
+        "question": "What DPIIT award did CIE receive in 2021?",
+        "answer": "In November 2021, CIE received ₹5 crore from DPIIT under the Startup India Seed Fund Scheme."
+      },
+      {
+        "question": "When was the MediaTech accelerator launched?",
+        "answer": "CIE and Arka Media Works jointly announced the MediaTech Startup Accelerator in February 2022."
+      },
+      {
+        "question": "What UK partnership did CIE announce in 2024?",
+        "answer": "In March 2024, CIE announced a collaboration with the UK's Royal Academy of Engineering, opening a pathway into the UK market via its Leaders in Innovation Fellowships programme."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 1998.",
+        "answer": "In 1998, IIIT Hyderabad founded — India's first IIIT, under Prof. Narendra Ahuja as first Director."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2008.",
+        "answer": "In 2008, CIE established; first startup SETU Software Systems founded by a PhD scholar."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2009.",
+        "answer": "In 2009, Support secured from Ministry of IT's TIDE scheme; home for “Startup Saturday” community meetups."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2010.",
+        "answer": "In 2010, Hydcubator startup support programme launched."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2011.",
+        "answer": "In 2011, CIE opens as a city-wide incubator, welcoming startups beyond the IIIT-H community."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2012.",
+        "answer": "In 2012, Recognised as a Technology Business Incubator by NSTEDB / DST."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2015.",
+        "answer": "In 2015, Moves into a dedicated 35,000+ sq. ft. incubation facility (120+ startup capacity)."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2018.",
+        "answer": "In 2018, IIIT-H celebrates its 20th anniversary; OJAS MedTech vertical takes shape."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2019.",
+        "answer": "In 2019, OJAS MedTech Bio-NEST formally launched with BIRAC support; AIC-IIITH Social Tech Incubator set up under NITI Aayog's AIM."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2020.",
+        "answer": "In 2020, COVID Hack accelerator with Pernod Ricard India Foundation; continued Avishkar/OJAS cohorts through the pandemic."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2021.",
+        "answer": "In 2021, ₹5 crore DPIIT Startup India Seed Fund award; selection for DST's NIDHI “AI in Mediatech” accelerator with Arka Media Works."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2022.",
+        "answer": "In 2022, MediaTech accelerator launched with Arka Media Works; Meta-supported XR programs introduced."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2024.",
+        "answer": "In 2024, Royal Academy of Engineering (UK) collaboration announced; Avishkar Summer and Winter cohorts run with 190+ and 200+ applicants respectively."
+      },
+      {
+        "question": "Give a summary of CIE/IIIT-H activity in 2026.",
+        "answer": "In 2026, “CIE V2.0” — sharpened focus on deep tech and research-led startup creation."
+      }
+    ],
+    "Team": [
+      {
+        "question": "Who is C. V. Jawahar at CIE?",
+        "answer": "C. V. Jawahar is CEO of CIE; also Dean of Research & Development at IIIT-H and a member of both the Governing and Executive Councils."
+      },
+      {
+        "question": "Who is Ramesh Loganathan at CIE?",
+        "answer": "Ramesh Loganathan is COO of CIE, and a member of the Governing and Executive Councils."
+      },
+      {
+        "question": "Who is Satish K. at CIE?",
+        "answer": "Satish K. is Head of Strategy at CIE."
+      },
+      {
+        "question": "Who is Nirupa Vijaykumar at CIE?",
+        "answer": "Nirupa Vijaykumar is Lead for Portfolio & Partnerships at CIE."
+      },
+      {
+        "question": "Who is Avanija Ramanan at CIE?",
+        "answer": "Avanija Ramanan is Lead for Programs & Accelerator at CIE."
+      },
+      {
+        "question": "Who is Sourabh Srivastava at CIE?",
+        "answer": "Sourabh Srivastava is Senior Analyst for Incubation & Programs at CIE."
+      },
+      {
+        "question": "Who is Pankaj Dwivedi at CIE?",
+        "answer": "Pankaj Dwivedi is Senior Analyst for Incubation & Finance at CIE."
+      },
+      {
+        "question": "Who is Sharath Vamshi at CIE?",
+        "answer": "Sharath Vamshi is Associate for Incubation & Programs at CIE."
+      },
+      {
+        "question": "Who is Susmitha Talla at CIE?",
+        "answer": "Susmitha Talla is Associate for Incubation & Programs at CIE."
+      },
+      {
+        "question": "Who is Pratyusha Marupaka at CIE?",
+        "answer": "Pratyusha Marupaka is Associate for Incubation & Programs at CIE."
+      },
+      {
+        "question": "Who is Deekshita Peechara at CIE?",
+        "answer": "Deekshita Peechara is Analyst for Incubation & Programs at CIE."
+      },
+      {
+        "question": "Who is Ashutosh Chowhan at CIE?",
+        "answer": "Ashutosh Chowhan is Analyst for Programs & Outreach at CIE."
+      },
+      {
+        "question": "Who is Rajat Somvanshi at CIE?",
+        "answer": "Rajat Somvanshi is Analyst for Investments & Finance at CIE."
+      },
+      {
+        "question": "Who is Neha Darshanam at CIE?",
+        "answer": "Neha Darshanam is Analyst for Programs at CIE."
+      },
+      {
+        "question": "Who is Akhil Dachepally at CIE?",
+        "answer": "Akhil Dachepally is Analyst for Programs at CIE."
+      },
+      {
+        "question": "Who is Erin Miller at CIE?",
+        "answer": "Erin Miller is Part of CIE's Programs & Partnerships team."
+      },
+      {
+        "question": "Who is Ravi Sarkunan at CIE?",
+        "answer": "Ravi Sarkunan is CEO of AIC-IIITH, CIE's Social Tech Incubator vertical."
+      },
+      {
+        "question": "Who is Abdul Mujeeb Shaik at CIE?",
+        "answer": "Abdul Mujeeb Shaik is Principal Analyst at AIC-IIITH."
+      },
+      {
+        "question": "Who is Rinkesh Dharod at CIE?",
+        "answer": "Rinkesh Dharod is Principal Analyst at AIC-IIITH."
+      },
+      {
+        "question": "Who is Anasua Tewari at CIE?",
+        "answer": "Anasua Tewari is Incubation Programs Analyst at AIC-IIITH."
+      },
+      {
+        "question": "Who is Vasudeva Varma at CIE?",
+        "answer": "Vasudeva Varma is A member of CIE's Governing and Executive Councils, and a Professor at IIIT Hyderabad."
+      },
+      {
+        "question": "Who is P. J. Narayanan at CIE?",
+        "answer": "P. J. Narayanan is A member of CIE's Governing Council."
+      },
+      {
+        "question": "Who is Y. Raghu Reddy at CIE?",
+        "answer": "Y. Raghu Reddy is A member of CIE's Governing and Executive Councils; Professor at SERC, IIIT-H."
+      },
+      {
+        "question": "Who is Manish Srivastava at CIE?",
+        "answer": "Manish Srivastava is A member of CIE's Governing Council."
+      },
+      {
+        "question": "Who is Sanjay Jesrani at CIE?",
+        "answer": "Sanjay Jesrani is A member of CIE's Governing and Executive Councils, and a Resident Mentor; also CEO & Founder of Go North Ventures."
+      },
+      {
+        "question": "Who is Vikram Vuppala at CIE?",
+        "answer": "Vikram Vuppala is A member of CIE's Governing Council."
+      },
+      {
+        "question": "Who is Jay Mukherjee at CIE?",
+        "answer": "Jay Mukherjee is A member of CIE's Executive Council."
+      },
+      {
+        "question": "Who is Raman Saxena at CIE?",
+        "answer": "Raman Saxena is A member of CIE's Executive Council."
+      },
+      {
+        "question": "Who is Dr. Radha Rangarajan at CIE?",
+        "answer": "Dr. Radha Rangarajan is A Resident Mentor at CIE."
+      },
+      {
+        "question": "Who is Ajay Jain at CIE?",
+        "answer": "Ajay Jain is A Resident Mentor at CIE."
+      },
+      {
+        "question": "Who is Ravi GSR at CIE?",
+        "answer": "Ravi GSR is A Resident Mentor at CIE, and Co-Founder of Co Creation Consulting."
+      },
+      {
+        "question": "Who is Sridhar Lanka at CIE?",
+        "answer": "Sridhar Lanka is A Resident Mentor at CIE, and Co-Founder of Co Creation Consulting."
+      },
+      {
+        "question": "Who is Sandip Poddar at CIE?",
+        "answer": "Sandip Poddar is A Resident Mentor at CIE."
+      },
+      {
+        "question": "Who is Gautham Sivaramakrishnan at CIE?",
+        "answer": "Gautham Sivaramakrishnan is A Resident Mentor at CIE."
+      },
+      {
+        "question": "Who is Dr. Rakesh Bhatia at CIE?",
+        "answer": "Dr. Rakesh Bhatia is A Resident Mentor at CIE."
+      },
+      {
+        "question": "Who is Vikrant Varshney at CIE?",
+        "answer": "Vikrant Varshney is A Resident Mentor at CIE, and Co-Founder & Managing Partner of the SucSEED Indovation Fund."
+      },
+      {
+        "question": "Who is Dr. Sonali Khanra at CIE?",
+        "answer": "Dr. Sonali Khanra is A Resident Mentor at CIE."
+      },
+      {
+        "question": "Who is Dr. Anthony Vipin Das at CIE?",
+        "answer": "Dr. Anthony Vipin Das is An OJAS mentor; Associate Director, L V Prasad Eye Institute."
+      },
+      {
+        "question": "Who is Azeemuddin Syed at CIE?",
+        "answer": "Azeemuddin Syed is An OJAS mentor; Associate Professor, IIIT Hyderabad."
+      },
+      {
+        "question": "Who is Ramjee Pallela at CIE?",
+        "answer": "Ramjee Pallela is An OJAS mentor; COO, AIC-CCMB."
+      },
+      {
+        "question": "Who is Dr. Ram Mohan Vadapalli at CIE?",
+        "answer": "Dr. Ram Mohan Vadapalli is An OJAS mentor; Senior Consultant Radiologist, Vijaya Diagnostics."
+      },
+      {
+        "question": "Who is Prof. Kavita Vemuri at CIE?",
+        "answer": "Prof. Kavita Vemuri is An OJAS and MediaTech mentor; Associate Professor, IIIT Hyderabad."
+      },
+      {
+        "question": "Who is Dr. Ambuj Chaturvedi at CIE?",
+        "answer": "Dr. Ambuj Chaturvedi is An OJAS mentor; Senior Vice President, IKP Knowledge Park."
+      },
+      {
+        "question": "Who is Dr. Srikanth Sundararajan at CIE?",
+        "answer": "Dr. Srikanth Sundararajan is A MediaTech accelerator mentor; General Partner, Ventureast."
+      },
+      {
+        "question": "Who is Rajat Ojha at CIE?",
+        "answer": "Rajat Ojha is A MediaTech accelerator mentor; CEO, Gamitronics."
+      },
+      {
+        "question": "Who is Viveck Verma at CIE?",
+        "answer": "Viveck Verma is A MediaTech accelerator mentor; Founder, UpSurge, and Senior Advisor, Telangana State Innovation Cell."
+      },
+      {
+        "question": "Who is Prakash Yalla at CIE?",
+        "answer": "Prakash Yalla is A MediaTech accelerator mentor; Head of Technology Transfer Office & Product Labs, IIIT-H."
+      },
+      {
+        "question": "Who is Anshu Sarje at CIE?",
+        "answer": "Anshu Sarje is A MediaTech accelerator mentor; Visiting Assistant Professor, CVEST, IIIT-H."
+      },
+      {
+        "question": "Who is Shobhu Yarlagadda at CIE?",
+        "answer": "Shobhu Yarlagadda is Co-founder & CEO of Arka Media Works, and Chief Mentor of CIE's MediaTech Accelerator."
+      },
+      {
+        "question": "Who is Veera Ganesh Yalla at CIE?",
+        "answer": "Veera Ganesh Yalla is CTO of iHub-Data, and a Chief Mentor for CIE's Mobility Accelerator."
+      },
+      {
+        "question": "Who is the CEO of CIE?",
+        "answer": "Prof. C. V. Jawahar is the CEO of CIE."
+      },
+      {
+        "question": "Who is the COO of CIE?",
+        "answer": "Ramesh Loganathan is the COO of CIE."
+      },
+      {
+        "question": "Who leads AIC-IIITH?",
+        "answer": "Ravi Sarkunan serves as CEO of AIC-IIITH."
+      },
+      {
+        "question": "How many people work in CIE's core operating team?",
+        "answer": "CIE's core operating team, as publicly listed, includes 16 members spanning leadership, programs, and finance roles."
+      },
+      {
+        "question": "How many members sit on CIE's Governing Council?",
+        "answer": "CIE's Governing Council has 8 listed members."
+      },
+      {
+        "question": "How many members sit on CIE's Executive Council?",
+        "answer": "CIE's Executive Council has 7 listed members."
+      },
+      {
+        "question": "Does CIE have a dedicated resident mentor network?",
+        "answer": "Yes, CIE maintains a bench of resident mentors, most bringing 10+ years of relevant industry or clinical experience."
+      },
+      {
+        "question": "What role does C. V. Jawahar play at CIE?",
+        "answer": "C. V. Jawahar's role at CIE: CEO of CIE; also Dean of Research & Development at IIIT-H and a member of both the Governing and Executive Councils."
+      },
+      {
+        "question": "What role does Ramesh Loganathan play at CIE?",
+        "answer": "Ramesh Loganathan's role at CIE: COO of CIE, and a member of the Governing and Executive Councils."
+      },
+      {
+        "question": "What role does Satish K. play at CIE?",
+        "answer": "Satish K.'s role at CIE: Head of Strategy at CIE."
+      },
+      {
+        "question": "What role does Nirupa Vijaykumar play at CIE?",
+        "answer": "Nirupa Vijaykumar's role at CIE: Lead for Portfolio & Partnerships at CIE."
+      },
+      {
+        "question": "What role does Avanija Ramanan play at CIE?",
+        "answer": "Avanija Ramanan's role at CIE: Lead for Programs & Accelerator at CIE."
+      },
+      {
+        "question": "What role does Sourabh Srivastava play at CIE?",
+        "answer": "Sourabh Srivastava's role at CIE: Senior Analyst for Incubation & Programs at CIE."
+      },
+      {
+        "question": "What role does Pankaj Dwivedi play at CIE?",
+        "answer": "Pankaj Dwivedi's role at CIE: Senior Analyst for Incubation & Finance at CIE."
+      },
+      {
+        "question": "What role does Sharath Vamshi play at CIE?",
+        "answer": "Sharath Vamshi's role at CIE: Associate for Incubation & Programs at CIE."
+      },
+      {
+        "question": "What role does Susmitha Talla play at CIE?",
+        "answer": "Susmitha Talla's role at CIE: Associate for Incubation & Programs at CIE."
+      },
+      {
+        "question": "What role does Pratyusha Marupaka play at CIE?",
+        "answer": "Pratyusha Marupaka's role at CIE: Associate for Incubation & Programs at CIE."
+      },
+      {
+        "question": "What role does Deekshita Peechara play at CIE?",
+        "answer": "Deekshita Peechara's role at CIE: Analyst for Incubation & Programs at CIE."
+      },
+      {
+        "question": "What role does Ashutosh Chowhan play at CIE?",
+        "answer": "Ashutosh Chowhan's role at CIE: Analyst for Programs & Outreach at CIE."
+      },
+      {
+        "question": "What role does Rajat Somvanshi play at CIE?",
+        "answer": "Rajat Somvanshi's role at CIE: Analyst for Investments & Finance at CIE."
+      },
+      {
+        "question": "What role does Neha Darshanam play at CIE?",
+        "answer": "Neha Darshanam's role at CIE: Analyst for Programs at CIE."
+      },
+      {
+        "question": "What role does Akhil Dachepally play at CIE?",
+        "answer": "Akhil Dachepally's role at CIE: Analyst for Programs at CIE."
+      },
+      {
+        "question": "What role does Erin Miller play at CIE?",
+        "answer": "Erin Miller's role at CIE: Part of CIE's Programs & Partnerships team."
+      },
+      {
+        "question": "What role does Ravi Sarkunan play at CIE?",
+        "answer": "Ravi Sarkunan's role at CIE: CEO of AIC-IIITH, CIE's Social Tech Incubator vertical."
+      },
+      {
+        "question": "What role does Abdul Mujeeb Shaik play at CIE?",
+        "answer": "Abdul Mujeeb Shaik's role at CIE: Principal Analyst at AIC-IIITH."
+      },
+      {
+        "question": "What role does Rinkesh Dharod play at CIE?",
+        "answer": "Rinkesh Dharod's role at CIE: Principal Analyst at AIC-IIITH."
+      },
+      {
+        "question": "What role does Anasua Tewari play at CIE?",
+        "answer": "Anasua Tewari's role at CIE: Incubation Programs Analyst at AIC-IIITH."
+      },
+      {
+        "question": "What role does Vasudeva Varma play at CIE?",
+        "answer": "Vasudeva Varma's role at CIE: A member of CIE's Governing and Executive Councils, and a Professor at IIIT Hyderabad."
+      },
+      {
+        "question": "What role does P. J. Narayanan play at CIE?",
+        "answer": "P. J. Narayanan's role at CIE: A member of CIE's Governing Council."
+      },
+      {
+        "question": "What role does Y. Raghu Reddy play at CIE?",
+        "answer": "Y. Raghu Reddy's role at CIE: A member of CIE's Governing and Executive Councils; Professor at SERC, IIIT-H."
+      },
+      {
+        "question": "What role does Manish Srivastava play at CIE?",
+        "answer": "Manish Srivastava's role at CIE: A member of CIE's Governing Council."
+      },
+      {
+        "question": "What role does Sanjay Jesrani play at CIE?",
+        "answer": "Sanjay Jesrani's role at CIE: A member of CIE's Governing and Executive Councils, and a Resident Mentor; also CEO & Founder of Go North Ventures."
+      },
+      {
+        "question": "What role does Vikram Vuppala play at CIE?",
+        "answer": "Vikram Vuppala's role at CIE: A member of CIE's Governing Council."
+      },
+      {
+        "question": "What role does Jay Mukherjee play at CIE?",
+        "answer": "Jay Mukherjee's role at CIE: A member of CIE's Executive Council."
+      },
+      {
+        "question": "What role does Raman Saxena play at CIE?",
+        "answer": "Raman Saxena's role at CIE: A member of CIE's Executive Council."
+      },
+      {
+        "question": "What role does Dr. Radha Rangarajan play at CIE?",
+        "answer": "Dr. Radha Rangarajan's role at CIE: A Resident Mentor at CIE."
+      },
+      {
+        "question": "What role does Ajay Jain play at CIE?",
+        "answer": "Ajay Jain's role at CIE: A Resident Mentor at CIE."
+      },
+      {
+        "question": "What role does Ravi GSR play at CIE?",
+        "answer": "Ravi GSR's role at CIE: A Resident Mentor at CIE, and Co-Founder of Co Creation Consulting."
+      },
+      {
+        "question": "What role does Sridhar Lanka play at CIE?",
+        "answer": "Sridhar Lanka's role at CIE: A Resident Mentor at CIE, and Co-Founder of Co Creation Consulting."
+      },
+      {
+        "question": "What role does Sandip Poddar play at CIE?",
+        "answer": "Sandip Poddar's role at CIE: A Resident Mentor at CIE."
+      },
+      {
+        "question": "What role does Gautham Sivaramakrishnan play at CIE?",
+        "answer": "Gautham Sivaramakrishnan's role at CIE: A Resident Mentor at CIE."
+      },
+      {
+        "question": "What role does Dr. Rakesh Bhatia play at CIE?",
+        "answer": "Dr. Rakesh Bhatia's role at CIE: A Resident Mentor at CIE."
+      },
+      {
+        "question": "What role does Vikrant Varshney play at CIE?",
+        "answer": "Vikrant Varshney's role at CIE: A Resident Mentor at CIE, and Co-Founder & Managing Partner of the SucSEED Indovation Fund."
+      },
+      {
+        "question": "What role does Dr. Sonali Khanra play at CIE?",
+        "answer": "Dr. Sonali Khanra's role at CIE: A Resident Mentor at CIE."
+      },
+      {
+        "question": "What role does Dr. Anthony Vipin Das play at CIE?",
+        "answer": "Dr. Anthony Vipin Das's role at CIE: An OJAS mentor; Associate Director, L V Prasad Eye Institute."
+      },
+      {
+        "question": "What role does Azeemuddin Syed play at CIE?",
+        "answer": "Azeemuddin Syed's role at CIE: An OJAS mentor; Associate Professor, IIIT Hyderabad."
+      },
+      {
+        "question": "What role does Ramjee Pallela play at CIE?",
+        "answer": "Ramjee Pallela's role at CIE: An OJAS mentor; COO, AIC-CCMB."
+      },
+      {
+        "question": "What role does Dr. Ram Mohan Vadapalli play at CIE?",
+        "answer": "Dr. Ram Mohan Vadapalli's role at CIE: An OJAS mentor; Senior Consultant Radiologist, Vijaya Diagnostics."
+      },
+      {
+        "question": "What role does Prof. Kavita Vemuri play at CIE?",
+        "answer": "Prof. Kavita Vemuri's role at CIE: An OJAS and MediaTech mentor; Associate Professor, IIIT Hyderabad."
+      },
+      {
+        "question": "What role does Dr. Ambuj Chaturvedi play at CIE?",
+        "answer": "Dr. Ambuj Chaturvedi's role at CIE: An OJAS mentor; Senior Vice President, IKP Knowledge Park."
+      },
+      {
+        "question": "What role does Dr. Srikanth Sundararajan play at CIE?",
+        "answer": "Dr. Srikanth Sundararajan's role at CIE: A MediaTech accelerator mentor; General Partner, Ventureast."
+      },
+      {
+        "question": "What role does Rajat Ojha play at CIE?",
+        "answer": "Rajat Ojha's role at CIE: A MediaTech accelerator mentor; CEO, Gamitronics."
+      },
+      {
+        "question": "What role does Viveck Verma play at CIE?",
+        "answer": "Viveck Verma's role at CIE: A MediaTech accelerator mentor; Founder, UpSurge, and Senior Advisor, Telangana State Innovation Cell."
+      },
+      {
+        "question": "What role does Prakash Yalla play at CIE?",
+        "answer": "Prakash Yalla's role at CIE: A MediaTech accelerator mentor; Head of Technology Transfer Office & Product Labs, IIIT-H."
+      },
+      {
+        "question": "What role does Anshu Sarje play at CIE?",
+        "answer": "Anshu Sarje's role at CIE: A MediaTech accelerator mentor; Visiting Assistant Professor, CVEST, IIIT-H."
+      },
+      {
+        "question": "What role does Shobhu Yarlagadda play at CIE?",
+        "answer": "Shobhu Yarlagadda's role at CIE: Co-founder & CEO of Arka Media Works, and Chief Mentor of CIE's MediaTech Accelerator."
+      },
+      {
+        "question": "What role does Veera Ganesh Yalla play at CIE?",
+        "answer": "Veera Ganesh Yalla's role at CIE: CTO of iHub-Data, and a Chief Mentor for CIE's Mobility Accelerator."
+      },
+      {
+        "question": "How many resident mentors are listed for OJAS specifically?",
+        "answer": "CIE lists at least 6 dedicated OJAS mentors, including clinicians and IIIT-H faculty, alongside its general resident mentor bench."
+      },
+      {
+        "question": "How many mentors are listed for the MediaTech Accelerator?",
+        "answer": "CIE lists 12 empanelled mentors for the MediaTech Accelerator."
+      }
+    ],
+    "Contact": [
+      {
+        "question": "What is CIE's registered address?",
+        "answer": "CIE's registered address is Vindhya C4, IIIT Hyderabad Campus, Gachibowli, Hyderabad, Telangana – 500032."
+      },
+      {
+        "question": "What is CIE's general email address?",
+        "answer": "CIE's general incubation email address is incubation@iiit.ac.in."
+      },
+      {
+        "question": "Is there an alternate email for CIE?",
+        "answer": "Yes, CIE also lists incubation@iiith.org as an alternate email."
+      },
+      {
+        "question": "What email should I use for program outreach queries?",
+        "answer": "Program outreach queries can be sent to cieoutreach@iiit.ac.in."
+      },
+      {
+        "question": "What is CIE's phone number?",
+        "answer": "CIE's phone number is 040 6653 1211."
+      },
+      {
+        "question": "What is CIE's official website?",
+        "answer": "CIE's official website is cie.iiit.ac.in."
+      },
+      {
+        "question": "How can I reach CIE about EIR programme queries specifically?",
+        "answer": "EIR programme queries can be directed to nirupa.vijaykumar@cie.iiit.ac.in."
+      },
+      {
+        "question": "Does CIE have a corporate enquiries channel?",
+        "answer": "Yes, CIE maintains a dedicated “Corporate Queries” contact form on its website for corporate partners."
+      },
+      {
+        "question": "Which city and neighbourhood is CIE located in?",
+        "answer": "CIE is located in Gachibowli, Hyderabad, within Hyderabad's established IT corridor."
+      },
+      {
+        "question": "How large is CIE's total incubation space?",
+        "answer": "CIE's total incubation space is approximately 35,000–40,000 sq. ft."
+      },
+      {
+        "question": "How much dedicated space does AIC-IIITH have?",
+        "answer": "AIC-IIITH separately maintains over 10,000 sq. ft. of co-working space, conference rooms, and meeting facilities."
+      },
+      {
+        "question": "Which research labs are physically near CIE?",
+        "answer": "CIE is in close physical proximity to IIIT-H's research labs, including CVIT, the Kohli Centre on Intelligent Systems, the Robotics Research Lab, and iHub-Data."
+      },
+      {
+        "question": "Why is CIE located on the IIIT-H campus rather than off-campus?",
+        "answer": "Being embedded within the IIIT-H campus lets resident startups draw directly on faculty expertise, prototyping labs, and ongoing research, while sitting inside an active innovation district."
+      }
+    ],
+    "Research Centres": [
+      {
+        "question": "What does Kohli Centre on Intelligent Systems (KCIS) focus on?",
+        "answer": "Kohli Centre on Intelligent Systems (KCIS) focuses on an umbrella research centre established in 2015 with TCS funding, advancing research, teaching, and entrepreneurship in Intelligent Systems."
+      },
+      {
+        "question": "What does Centre for Visual Information Technology (CVIT) focus on?",
+        "answer": "Centre for Visual Information Technology (CVIT) focuses on computer vision, image processing, computer graphics, pattern recognition, and machine learning, led by Prof. C. V. Jawahar."
+      },
+      {
+        "question": "What does Language Technologies Research Centre (LTRC) focus on?",
+        "answer": "Language Technologies Research Centre (LTRC) focuses on understanding and processing natural language in speech and text; the largest academic centre for speech and language technology in South Asia."
+      },
+      {
+        "question": "What does Robotics Research Centre (RRC) focus on?",
+        "answer": "Robotics Research Centre (RRC) focuses on mobile and aerial robotics, robotic vision, mechanism design, and multi-robot systems."
+      },
+      {
+        "question": "What does Machine Learning Lab (MLL) focus on?",
+        "answer": "Machine Learning Lab (MLL) focuses on core machine learning research enabling systems to learn from their environment and make automated decisions."
+      },
+      {
+        "question": "What does Cognitive Science Lab (CogSci) focus on?",
+        "answer": "Cognitive Science Lab (CogSci) focuses on interdisciplinary study of mind and behaviour drawing on AI, psychology, neuroscience, linguistics, and philosophy."
+      },
+      {
+        "question": "What does Precog Research Group focus on?",
+        "answer": "Precog Research Group focuses on study and security/privacy analysis of social systems such as Twitter and Facebook."
+      },
+      {
+        "question": "What does Social and Human Applications for AI (SAHAAI) focus on?",
+        "answer": "Social and Human Applications for AI (SAHAAI) focuses on assessing the social impact of AI and automation on the IT job sector and online behaviour."
+      },
+      {
+        "question": "What does Signal Processing & Communications Research Centre (SPCRC) focus on?",
+        "answer": "Signal Processing & Communications Research Centre (SPCRC) focuses on fundamental and applied research in signal processing and communication engineering, established in 2003."
+      },
+      {
+        "question": "What does Data Sciences and Analytics Centre (DSAC) focus on?",
+        "answer": "Data Sciences and Analytics Centre (DSAC) focuses on research, technology transfer, and systems-building in data engineering."
+      },
+      {
+        "question": "What does iHub-Data focus on?",
+        "answer": "iHub-Data focuses on a technology innovation and research translation hub under the National Mission on Interdisciplinary Cyber-Physical Systems, focused on Data Banks, Services, and Analytics."
+      },
+      {
+        "question": "What does Centre for Quantum Science and Technology focus on?",
+        "answer": "Centre for Quantum Science and Technology focuses on IIIT-H's newest research centre, and the first of its kind in India dedicated to quantum technology."
+      },
+      {
+        "question": "Which research centre does Prof. C. V. Jawahar lead?",
+        "answer": "Prof. C. V. Jawahar leads CVIT, IIIT-H's Centre for Visual Information Technology."
+      },
+      {
+        "question": "Which centre is the largest academic speech and language technology centre in South Asia?",
+        "answer": "IIIT-H's Language Technologies Research Centre (LTRC) is the largest academic centre for speech and language technology in South Asia."
+      },
+      {
+        "question": "When was iHub-Data established, and under what mission?",
+        "answer": "iHub-Data was established under the National Mission on Interdisciplinary Cyber-Physical Systems (NM-ICPS)."
+      },
+      {
+        "question": "How does IIIT-H's research feed into CIE's startups?",
+        "answer": "CIE's Deeptech-track startups are frequently seeded directly from ongoing faculty or PhD-scholar research within centres like CVIT, LTRC, RRC, and iHub-Data."
+      },
+      {
+        "question": "Which IIIT-H centre works on an umbrella research centre established in 2015 with TCS funding?",
+        "answer": "Kohli Centre on Intelligent Systems (KCIS) works on an umbrella research centre established in 2015 with TCS funding, advancing research, teaching, and entrepreneurship in Intelligent Systems."
+      },
+      {
+        "question": "Which IIIT-H centre works on computer vision?",
+        "answer": "Centre for Visual Information Technology (CVIT) works on computer vision, image processing, computer graphics, pattern recognition, and machine learning, led by Prof. C. V. Jawahar."
+      },
+      {
+        "question": "Which IIIT-H centre works on understanding and processing natural language in speech and text; the largest academic centre for speech and language technology in South Asia?",
+        "answer": "Language Technologies Research Centre (LTRC) works on understanding and processing natural language in speech and text; the largest academic centre for speech and language technology in South Asia."
+      },
+      {
+        "question": "Which IIIT-H centre works on mobile and aerial robotics?",
+        "answer": "Robotics Research Centre (RRC) works on mobile and aerial robotics, robotic vision, mechanism design, and multi-robot systems."
+      },
+      {
+        "question": "Which IIIT-H centre works on core machine learning research enabling systems to learn from their environment and make automated decisions?",
+        "answer": "Machine Learning Lab (MLL) works on core machine learning research enabling systems to learn from their environment and make automated decisions."
+      },
+      {
+        "question": "Which IIIT-H centre works on interdisciplinary study of mind and behaviour drawing on AI?",
+        "answer": "Cognitive Science Lab (CogSci) works on interdisciplinary study of mind and behaviour drawing on AI, psychology, neuroscience, linguistics, and philosophy."
+      },
+      {
+        "question": "Which IIIT-H centre works on study and security/privacy analysis of social systems such as Twitter and Facebook?",
+        "answer": "Precog Research Group works on study and security/privacy analysis of social systems such as Twitter and Facebook."
+      },
+      {
+        "question": "Which IIIT-H centre works on assessing the social impact of AI and automation on the IT job sector and online behaviour?",
+        "answer": "Social and Human Applications for AI (SAHAAI) works on assessing the social impact of AI and automation on the IT job sector and online behaviour."
+      },
+      {
+        "question": "Which IIIT-H centre works on fundamental and applied research in signal processing and communication engineering?",
+        "answer": "Signal Processing & Communications Research Centre (SPCRC) works on fundamental and applied research in signal processing and communication engineering, established in 2003."
+      },
+      {
+        "question": "Which IIIT-H centre works on research?",
+        "answer": "Data Sciences and Analytics Centre (DSAC) works on research, technology transfer, and systems-building in data engineering."
+      },
+      {
+        "question": "Which IIIT-H centre works on a technology innovation and research translation hub under the National Mission on Interdisciplinary Cyber-Physical Systems?",
+        "answer": "iHub-Data works on a technology innovation and research translation hub under the National Mission on Interdisciplinary Cyber-Physical Systems, focused on Data Banks, Services, and Analytics."
+      },
+      {
+        "question": "Which IIIT-H centre works on IIIT-H's newest research centre?",
+        "answer": "Centre for Quantum Science and Technology works on IIIT-H's newest research centre, and the first of its kind in India dedicated to quantum technology."
+      }
+    ],
+    "Glossary": [
+      {
+        "question": "What does AIC-IIITH stand for?",
+        "answer": "AIC-IIITH stands for Atal Incubation Centre, IIIT Hyderabad — CIE's Social Tech Incubator vertical, set up in 2019 under NITI Aayog's Atal Innovation Mission."
+      },
+      {
+        "question": "What does OJAS stand for?",
+        "answer": "OJAS stands for CIE's MedTech Incubator and Accelerator vertical, focused on healthtech, diagnostics, and medical devices."
+      },
+      {
+        "question": "What does Avishkar stand for?",
+        "answer": "Avishkar stands for CIE's flagship Deeptech Venture Studio / accelerator programme."
+      },
+      {
+        "question": "What does DST stand for?",
+        "answer": "DST stands for Department of Science & Technology, Government of India — an early and continuing supporter of CIE."
+      },
+      {
+        "question": "What does NIDHI stand for?",
+        "answer": "NIDHI stands for National Initiative for Developing and Harnessing Innovations — a DST umbrella programme supporting incubators and accelerators."
+      },
+      {
+        "question": "What does PRAYAS stand for?",
+        "answer": "PRAYAS stands for Promoting and Accelerating Young and Aspiring innovators — a NIDHI scheme under which CIE runs a Prototyping Centre."
+      },
+      {
+        "question": "What does EIR stand for?",
+        "answer": "EIR stands for Entrepreneur in Residence — a CIE co-creation programme enabling founders to build a startup around IIIT-H research."
+      },
+      {
+        "question": "What does MeitY stand for?",
+        "answer": "MeitY stands for Ministry of Electronics and Information Technology, Government of India — supports CIE via the TIDE scheme."
+      },
+      {
+        "question": "What does TIDE stand for?",
+        "answer": "TIDE stands for Technology Incubation and Development of Entrepreneurs — a MeitY scheme supporting technology incubators."
+      },
+      {
+        "question": "What does BIRAC stand for?",
+        "answer": "BIRAC stands for Biotechnology Industry Research Assistance Council — supported the launch of CIE's OJAS MedTech vertical."
+      },
+      {
+        "question": "What does BioNEST stand for?",
+        "answer": "BioNEST stands for A BIRAC bio-incubator scheme, under which OJAS MedTech Bio-NEST was launched in 2019."
+      },
+      {
+        "question": "What does DPIIT stand for?",
+        "answer": "DPIIT stands for Department for Promotion of Industry and Internal Trade — awarded CIE ₹5 crore in 2021 under the Startup India Seed Fund Scheme."
+      },
+      {
+        "question": "What does NITI Aayog / AIM stand for?",
+        "answer": "NITI Aayog / AIM stands for NITI Aayog's Atal Innovation Mission — the government body under which AIC-IIITH was set up."
+      },
+      {
+        "question": "What does FICCI FLO stand for?",
+        "answer": "FICCI FLO stands for FICCI Ladies Organisation — a CIE patron supporting women-led entrepreneurship."
+      },
+      {
+        "question": "What does TBI stand for?",
+        "answer": "TBI stands for Technology Business Incubator — the recognition category CIE received from NSTEDB/DST in 2012."
+      },
+      {
+        "question": "What does NSTEDB stand for?",
+        "answer": "NSTEDB stands for National Science and Technology Entrepreneurship Development Board — the DST body that recognised CIE as a TBI."
+      },
+      {
+        "question": "What does KCIS stand for?",
+        "answer": "KCIS stands for Kohli Centre on Intelligent Systems — IIIT-H's umbrella AI research centre, established 2015."
+      },
+      {
+        "question": "What does CVIT stand for?",
+        "answer": "CVIT stands for Centre for Visual Information Technology — IIIT-H's computer vision research centre."
+      },
+      {
+        "question": "What does LTRC stand for?",
+        "answer": "LTRC stands for Language Technologies Research Centre — IIIT-H's speech and language processing research centre."
+      },
+      {
+        "question": "What is AIC-IIITH in the context of CIE?",
+        "answer": "AIC-IIITH refers to Atal Incubation Centre, IIIT Hyderabad — CIE's Social Tech Incubator vertical, set up in 2019 under NITI Aayog's Atal Innovation Mission."
+      },
+      {
+        "question": "What is OJAS in the context of CIE?",
+        "answer": "OJAS refers to CIE's MedTech Incubator and Accelerator vertical, focused on healthtech, diagnostics, and medical devices."
+      },
+      {
+        "question": "What is Avishkar in the context of CIE?",
+        "answer": "Avishkar refers to CIE's flagship Deeptech Venture Studio / accelerator programme."
+      },
+      {
+        "question": "What is DST in the context of CIE?",
+        "answer": "DST refers to Department of Science & Technology, Government of India — an early and continuing supporter of CIE."
+      },
+      {
+        "question": "What is NIDHI in the context of CIE?",
+        "answer": "NIDHI refers to National Initiative for Developing and Harnessing Innovations — a DST umbrella programme supporting incubators and accelerators."
+      },
+      {
+        "question": "What is PRAYAS in the context of CIE?",
+        "answer": "PRAYAS refers to Promoting and Accelerating Young and Aspiring innovators — a NIDHI scheme under which CIE runs a Prototyping Centre."
+      },
+      {
+        "question": "What is EIR in the context of CIE?",
+        "answer": "EIR refers to Entrepreneur in Residence — a CIE co-creation programme enabling founders to build a startup around IIIT-H research."
+      },
+      {
+        "question": "What is MeitY in the context of CIE?",
+        "answer": "MeitY refers to Ministry of Electronics and Information Technology, Government of India — supports CIE via the TIDE scheme."
+      },
+      {
+        "question": "What is TIDE in the context of CIE?",
+        "answer": "TIDE refers to Technology Incubation and Development of Entrepreneurs — a MeitY scheme supporting technology incubators."
+      },
+      {
+        "question": "What is BIRAC in the context of CIE?",
+        "answer": "BIRAC refers to Biotechnology Industry Research Assistance Council — supported the launch of CIE's OJAS MedTech vertical."
+      },
+      {
+        "question": "What is BioNEST in the context of CIE?",
+        "answer": "BioNEST refers to A BIRAC bio-incubator scheme, under which OJAS MedTech Bio-NEST was launched in 2019."
+      },
+      {
+        "question": "What is DPIIT in the context of CIE?",
+        "answer": "DPIIT refers to Department for Promotion of Industry and Internal Trade — awarded CIE ₹5 crore in 2021 under the Startup India Seed Fund Scheme."
+      },
+      {
+        "question": "What is NITI Aayog / AIM in the context of CIE?",
+        "answer": "NITI Aayog / AIM refers to NITI Aayog's Atal Innovation Mission — the government body under which AIC-IIITH was set up."
+      },
+      {
+        "question": "What is FICCI FLO in the context of CIE?",
+        "answer": "FICCI FLO refers to FICCI Ladies Organisation — a CIE patron supporting women-led entrepreneurship."
+      },
+      {
+        "question": "What is TBI in the context of CIE?",
+        "answer": "TBI refers to Technology Business Incubator — the recognition category CIE received from NSTEDB/DST in 2012."
+      },
+      {
+        "question": "What is NSTEDB in the context of CIE?",
+        "answer": "NSTEDB refers to National Science and Technology Entrepreneurship Development Board — the DST body that recognised CIE as a TBI."
+      },
+      {
+        "question": "What is KCIS in the context of CIE?",
+        "answer": "KCIS refers to Kohli Centre on Intelligent Systems — IIIT-H's umbrella AI research centre, established 2015."
+      },
+      {
+        "question": "What is CVIT in the context of CIE?",
+        "answer": "CVIT refers to Centre for Visual Information Technology — IIIT-H's computer vision research centre."
+      },
+      {
+        "question": "What is LTRC in the context of CIE?",
+        "answer": "LTRC refers to Language Technologies Research Centre — IIIT-H's speech and language processing research centre."
+      }
+    ],
+    "Avishkar": [
+      {
+        "question": "What is Avishkar?",
+        "answer": "Avishkar is CIE's flagship deep-tech venture studio and accelerator, a six-month cohort-based programme run twice a year."
+      },
+      {
+        "question": "How much funding can an Avishkar startup receive?",
+        "answer": "Depending on stage and validation, Avishkar seed funding can go up to ₹40 lakh (with a base offer up to ₹10 lakh)."
+      },
+      {
+        "question": "How long does an Avishkar cohort run?",
+        "answer": "Each Avishkar cohort runs for six months, with a new cohort starting twice a year."
+      },
+      {
+        "question": "What focus areas does Avishkar cover?",
+        "answer": "Avishkar focuses on AI, AR/VR, Robotics, Machine Learning, Computer Vision, general Deep Tech, and NLP."
+      },
+      {
+        "question": "Who is eligible to apply to Avishkar?",
+        "answer": "Eligible applicants must be registered in India, have a full-time founder, ideally have a basic MVP with customer validation, and be based on emerging technologies."
+      },
+      {
+        "question": "What is the Avishkar selection process?",
+        "answer": "Shortlisted applicants pitch to a panel at IIIT-H, and are informed of the outcome within about a week."
+      },
+      {
+        "question": "Who should I contact with Avishkar questions?",
+        "answer": "Avishkar applicants can write to cieoutreach@iiit.ac.in for further information."
+      },
+      {
+        "question": "What facilities does Avishkar provide?",
+        "answer": "Avishkar provides mentoring, prototyping and research lab access, cloud credits, and network-building through CIE events."
+      },
+      {
+        "question": "Is DreamVu an Avishkar portfolio startup?",
+        "answer": "Yes, DreamVu, a computer vision company building 3D panoramic depth-perception cameras, is listed under CIE's Avishkar portfolio."
+      },
+      {
+        "question": "Is Xmachines an Avishkar portfolio startup?",
+        "answer": "Yes, Xmachines, an AI hardware and vision systems company, is listed under CIE's Avishkar portfolio."
+      },
+      {
+        "question": "Is DaveAI an Avishkar portfolio startup?",
+        "answer": "Yes, DaveAI (Dave.ai), a conversational AI company, is listed under CIE's Avishkar portfolio."
+      },
+      {
+        "question": "Is Sastra Robotics an Avishkar portfolio startup?",
+        "answer": "Yes, Sastra Robotics, an industrial and educational robotics company, is listed under CIE's Avishkar portfolio."
+      },
+      {
+        "question": "Is Instoried an Avishkar portfolio startup?",
+        "answer": "Yes, Instoried, an AI-powered content and NLP company, is listed under CIE's Avishkar portfolio."
+      },
+      {
+        "question": "What did Xmachines' founder say about CIE?",
+        "answer": "Xmachines founder Trivikram said CIE offered the right combination of funding, technological support, and well-tailored mentoring that propelled the company forward."
+      },
+      {
+        "question": "What did Dave.ai's founder say about CIE?",
+        "answer": "Dave.ai founder Sriram said CIE's mentors deep-dive to understand a startup's journey, making their input relevant and valid for scaling."
+      },
+      {
+        "question": "How many startups pitched at the Avishkar Summer Cohort 2024 event?",
+        "answer": "19 startups pitched at the Avishkar Accelerator Summer Cohort 2024 event, selected from over 193 applicants."
+      },
+      {
+        "question": "How many startups pitched at the Avishkar Winter Cohort 2024 event?",
+        "answer": "21 startups pitched at the Avishkar Accelerator Winter Cohort 2024 event, selected from over 200 applications."
+      },
+      {
+        "question": "Does Avishkar require a working product to apply?",
+        "answer": "Avishkar prefers applicants to have at least a basic MVP with some customer validation, though a full-time founder and Indian registration are the firmer requirements."
+      },
+      {
+        "question": "Is Avishkar open to pre-revenue startups?",
+        "answer": "Avishkar accepts startups at the MVP stage; extensive revenue is not a stated requirement, but customer validation is preferred."
+      }
+    ],
+    "OJAS": [
+      {
+        "question": "What is OJAS?",
+        "answer": "OJAS is CIE's MedTech incubation and acceleration vertical, focused on healthtech, diagnostics, biotech, and medical devices."
+      },
+      {
+        "question": "How much funding can an OJAS startup receive?",
+        "answer": "Depending on stage and validation, OJAS seed funding can reach up to ₹40 lakh."
+      },
+      {
+        "question": "What does it cost to join OJAS?",
+        "answer": "Selected OJAS startups pay ₹4,500 per seat, and taking incubation space (minimum one seat) is mandatory."
+      },
+      {
+        "question": "How long does an OJAS cohort run?",
+        "answer": "Each OJAS cohort runs for six months, with a new cohort starting twice a year."
+      },
+      {
+        "question": "What is the OJAS PEP Program?",
+        "answer": "OJAS PEP is a one-year Program Execution Partner Fellowship for researchers and medical professionals building an entrepreneurial career in healthcare."
+      },
+      {
+        "question": "Who mentors OJAS startups?",
+        "answer": "OJAS mentors include Dr. Anthony Vipin Das (LV Prasad Eye Institute), Azeemuddin Syed (IIIT-H), and Ramjee Pallela (AIC-CCMB), among others."
+      },
+      {
+        "question": "Is Logy.AI an OJAS portfolio startup?",
+        "answer": "Yes, Logy.AI, an AI-powered oral health diagnostics company, is listed under CIE's OJAS MedTech portfolio."
+      },
+      {
+        "question": "Is Eskin Doctor an OJAS portfolio startup?",
+        "answer": "Yes, Eskin Doctor, an AI-based dermatology diagnostics company, is listed under CIE's OJAS MedTech portfolio."
+      },
+      {
+        "question": "Is Astromeda an OJAS portfolio startup?",
+        "answer": "Yes, Astromeda is listed under CIE's OJAS MedTech portfolio."
+      },
+      {
+        "question": "What healthcare partnership did Logy.AI announce?",
+        "answer": "Logy.AI partnered with Colgate-Palmolive Nigeria to launch an AI-powered WhatsApp oral-health bot called “My Tooth Doc,” aiming to reach over 20 million people."
+      },
+      {
+        "question": "What sectors does OJAS cover?",
+        "answer": "OJAS covers MedTech, Life Sciences, Biotechnology, Diagnostics, and Wellness."
+      },
+      {
+        "question": "When did OJAS launch?",
+        "answer": "OJAS MedTech Bio-NEST formally launched in February 2019, supported by BIRAC and the Government of Telangana."
+      },
+      {
+        "question": "Is incubation space mandatory for OJAS startups?",
+        "answer": "Yes, taking up incubation space (minimum one seat) is mandatory for selected OJAS startups."
+      },
+      {
+        "question": "Does OJAS provide lab access?",
+        "answer": "Yes, OJAS provides access to prototyping labs, research labs, and dedicated MedTech Labs."
+      }
+    ],
+    "AIC-IIITH": [
+      {
+        "question": "What is AIC-IIITH?",
+        "answer": "AIC-IIITH is CIE's Atal Incubation Centre, dedicated to tech-based social enterprises pursuing the UN Sustainable Development Goals."
+      },
+      {
+        "question": "Who supports AIC-IIITH?",
+        "answer": "AIC-IIITH is supported by the Atal Innovation Mission, NITI Aayog, Government of India."
+      },
+      {
+        "question": "When was AIC-IIITH set up?",
+        "answer": "AIC-IIITH was set up in 2019."
+      },
+      {
+        "question": "What does the AIC Incubation Program offer?",
+        "answer": "The AIC Incubation Program equips startups with hard and soft skills and mentor support, ending with a pitch opportunity for seed funding."
+      },
+      {
+        "question": "How much space does AIC-IIITH occupy?",
+        "answer": "AIC-IIITH occupies over 10,000 sq. ft. of dedicated co-working and meeting space."
+      },
+      {
+        "question": "What greentech programme did AIC-IIITH run in 2024?",
+        "answer": "AIC-IIITH selected 10 greentech startups for the EPAM Social Impact Innovation Programme in May 2024, offering equity-free grants up to ₹5 lakh."
+      }
+    ],
+    "MediaTech": [
+      {
+        "question": "What is the MediaTech Accelerator?",
+        "answer": "The AI in MediaTech Accelerator is a DST-supported CIE initiative run jointly with Arka Media Works, producers of the Baahubali films."
+      },
+      {
+        "question": "What focus areas does the MediaTech Accelerator cover?",
+        "answer": "MediaTech covers Virtual Production, the Metaverse (VR/AR, NFTs, gaming tech), and Media & Journalism (OTT analytics, adtech)."
+      },
+      {
+        "question": "How much funding does the MediaTech Accelerator offer?",
+        "answer": "The MediaTech Accelerator offers growth investment funding of up to ₹50 lakh."
+      },
+      {
+        "question": "Who is Chief Mentor of the MediaTech Accelerator?",
+        "answer": "Arka Media Works CEO Shobhu Yarlagadda and CIE COO Ramesh Loganathan serve as Chief Mentors of the MediaTech Accelerator."
+      },
+      {
+        "question": "Is Joly AI a MediaTech portfolio startup?",
+        "answer": "Yes, Joly AI is listed under CIE's MediaTech portfolio."
+      },
+      {
+        "question": "Is Contelligenz a MediaTech portfolio startup?",
+        "answer": "Yes, Contelligenz, an AI-driven content intelligence company, is listed under CIE's MediaTech portfolio."
+      },
+      {
+        "question": "What kind of playbooks does the MediaTech Accelerator offer?",
+        "answer": "The MediaTech Accelerator offers structured playbooks and frameworks drawn from Arka Media Works' industry experience."
+      }
+    ],
+    "Mobility": [
+      {
+        "question": "What is the Mobility Accelerator?",
+        "answer": "The AI in Mobility Accelerator is a DST-supported CIE initiative focused on ADAS, mobility technology, road safety, and freight."
+      },
+      {
+        "question": "How much funding does the Mobility Accelerator offer?",
+        "answer": "The Mobility Accelerator offers growth investment funding of up to ₹50 lakh."
+      },
+      {
+        "question": "Who is Chief Mentor of the Mobility Accelerator?",
+        "answer": "Ramesh Loganathan and Veera Ganesh Yalla (CTO, iHub-Data) serve as Chief Mentors of the Mobility Accelerator."
+      },
+      {
+        "question": "What benefits does the Mobility Accelerator share with MediaTech?",
+        "answer": "Both offer technology mentoring, faculty research access, investor networks, market access support, and funding up to ₹50 lakh."
+      }
+    ],
+    "NIDHI-EIR": [
+      {
+        "question": "What is the DST NIDHI-EIR programme?",
+        "answer": "NIDHI-EIR (Entrepreneur in Residence) lets founders build a deep-tech startup by co-creating with IIIT-H research, supported by DST and NIDHI."
+      },
+      {
+        "question": "What focus verticals does EIR cover?",
+        "answer": "EIR covers Smart City, Mobility, MedTech, Traffic & Road Safety, Natural Language Translation, and Industry 4.0."
+      },
+      {
+        "question": "What monthly fellowship does an EIR fellow receive?",
+        "answer": "An EIR fellow receives a monthly fellowship of ₹30,000."
+      },
+      {
+        "question": "How much seed funding can an EIR fellow receive?",
+        "answer": "EIR fellows can receive seed funding of up to ₹25 lakh, released upon achieving agreed milestones."
+      },
+      {
+        "question": "What education is required to apply for EIR?",
+        "answer": "Applicants need 4 years of full-time science/engineering education, or a 3-year degree plus 2 years of relevant post-degree work experience."
+      },
+      {
+        "question": "Can EIR fellows hold another job while in the programme?",
+        "answer": "No — EIR fellows must pursue their entrepreneurial work full time and cannot hold any other remuneration or fellowship concurrently."
+      },
+      {
+        "question": "What technology must an EIR proposal be based on?",
+        "answer": "The proposed EIR solution should be powered by AI/ML, computer vision, or robotics technology."
+      },
+      {
+        "question": "Can SC/ST applicants apply to EIR?",
+        "answer": "Yes, SC/ST category applicants may apply to EIR but must provide a caste certificate as requested by the Program Execution Partner."
+      },
+      {
+        "question": "What is the EIR selection process?",
+        "answer": "EIR selection follows three steps: screening, shortlisting interviews, and final selection and onboarding."
+      }
+    ],
+    "NIDHI-PRAYAS": [
+      {
+        "question": "What is NIDHI-PRAYAS?",
+        "answer": "NIDHI-PRAYAS is CIE's Prototyping Centre, offering a prototyping grant and Fab Lab access to move an idea to a working prototype."
+      },
+      {
+        "question": "Who is eligible for NIDHI-PRAYAS?",
+        "answer": "Eligible applicants are Indian citizens aged 18+; startups must be under 7 years old with turnover not exceeding ₹25 lakh annually."
+      },
+      {
+        "question": "What equipment is available at the PRAYAS Fab Lab?",
+        "answer": "The Fab Lab includes 3D printing machines, cutting machines, welding machines, and a dedicated electrical lab."
+      },
+      {
+        "question": "What is the goal of the NIDHI-PRAYAS Centre?",
+        "answer": "PRAYAS aims to translate innovative ideas into working prototypes and act as a pre-incubation pipeline toward full startup incubation."
+      },
+      {
+        "question": "Can a team apply to NIDHI-PRAYAS, or only individuals?",
+        "answer": "Both individual innovators and teams may apply to NIDHI-PRAYAS; teams must agree on a lead innovator to receive funds."
+      },
+      {
+        "question": "Who owns the IP generated under NIDHI-PRAYAS?",
+        "answer": "Generated IP vests with the innovator or team for commercialisation under NIDHI-PRAYAS."
+      }
+    ],
+    "Corporate Innovation": [
+      {
+        "question": "What is CIE's Corporate Innovation function?",
+        "answer": "Corporate Innovation links a corporate partner's problem statement, IIIT-H lab research, and startup innovation via a three-way co-creation model."
+      },
+      {
+        "question": "Which corporates has CIE partnered with for innovation challenges?",
+        "answer": "Corporate Innovation partners include Optum, Pactera EDGE, the Pernod Ricard India Foundation (PRIF), and Meta's XR Startup Program."
+      },
+      {
+        "question": "What is PRIF?",
+        "answer": "PRIF is CIE's Pernod Ricard India Foundation programme dedicated to supporting women entrepreneurs."
+      }
+    ],
+    "Patrons": [
+      {
+        "question": "What is MeitY TIDE / Sparkup at CIE?",
+        "answer": "TIDE (branded “Sparkup”) is a long-standing MeitY scheme supporting technology entrepreneurship at CIE, including through TIDE 2.0."
+      },
+      {
+        "question": "What role does FICCI FLO play at CIE?",
+        "answer": "FICCI FLO is a CIE patron supporting women-led entrepreneurship, notably through the FLO Incubator@CIE launched in 2020."
+      },
+      {
+        "question": "What is CIE's relationship with iHub-Data?",
+        "answer": "iHub-Data is a direct patron of CIE, closely linked to CIE's Mobility accelerator through its CTO's mentorship role."
+      }
+    ],
+    "CIE Labs": [
+      {
+        "question": "What are CIE Labs?",
+        "answer": "CIE Labs are community initiatives — CV Labs, RootNode, Research Cafe, and DeepTech Co Workz — creating informal touchpoints between researchers, mentors, and founders."
+      },
+      {
+        "question": "What is RootNode?",
+        "answer": "RootNode is a 3-month programme connecting startups with IIIT-H research experts to tackle technical challenges."
+      },
+      {
+        "question": "What is DT CoWorkz?",
+        "answer": "DT CoWorkz is a research-driven co-working space for Gen AI, NLP, Robotics, and ML startups, offering access to IIIT-H research and advisory."
+      }
+    ],
+    "Portfolio": [
+      {
+        "question": "Is OnwardAssist part of CIE's startup portfolio?",
+        "answer": "Yes, OnwardAssist appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Dream Web Services part of CIE's startup portfolio?",
+        "answer": "Yes, Dream Web Services appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is ScrapShut part of CIE's startup portfolio?",
+        "answer": "Yes, ScrapShut appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Julien Innovations part of CIE's startup portfolio?",
+        "answer": "Yes, Julien Innovations appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Qualivon Technologies part of CIE's startup portfolio?",
+        "answer": "Yes, Qualivon Technologies appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is GoFloat part of CIE's startup portfolio?",
+        "answer": "Yes, GoFloat appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Sabio part of CIE's startup portfolio?",
+        "answer": "Yes, Sabio appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Ayata Intelligence part of CIE's startup portfolio?",
+        "answer": "Yes, Ayata Intelligence appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Dive.tech part of CIE's startup portfolio?",
+        "answer": "Yes, Dive.tech appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Nitro Tech Solutions part of CIE's startup portfolio?",
+        "answer": "Yes, Nitro Tech Solutions appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Follo Platforms part of CIE's startup portfolio?",
+        "answer": "Yes, Follo Platforms appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is HariSynom part of CIE's startup portfolio?",
+        "answer": "Yes, HariSynom appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is ChargeKart part of CIE's startup portfolio?",
+        "answer": "Yes, ChargeKart appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is SmartRecon Tech part of CIE's startup portfolio?",
+        "answer": "Yes, SmartRecon Tech appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Triolt Energy part of CIE's startup portfolio?",
+        "answer": "Yes, Triolt Energy appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Validus Techfin part of CIE's startup portfolio?",
+        "answer": "Yes, Validus Techfin appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Contentstack part of CIE's startup portfolio?",
+        "answer": "Yes, Contentstack appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Perceptyne part of CIE's startup portfolio?",
+        "answer": "Yes, Perceptyne appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Onivart part of CIE's startup portfolio?",
+        "answer": "Yes, Onivart appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Amita Care part of CIE's startup portfolio?",
+        "answer": "Yes, Amita Care appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Boltzmann part of CIE's startup portfolio?",
+        "answer": "Yes, Boltzmann appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Favo Robotics part of CIE's startup portfolio?",
+        "answer": "Yes, Favo Robotics appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Juxt Smartmandate part of CIE's startup portfolio?",
+        "answer": "Yes, Juxt Smartmandate appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Veramasa part of CIE's startup portfolio?",
+        "answer": "Yes, Veramasa appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Leafcraft Studios part of CIE's startup portfolio?",
+        "answer": "Yes, Leafcraft Studios appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Zoreum part of CIE's startup portfolio?",
+        "answer": "Yes, Zoreum appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Elite Seva part of CIE's startup portfolio?",
+        "answer": "Yes, Elite Seva appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Oroglee part of CIE's startup portfolio?",
+        "answer": "Yes, Oroglee appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Axiado part of CIE's startup portfolio?",
+        "answer": "Yes, Axiado appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is LoyalTails part of CIE's startup portfolio?",
+        "answer": "Yes, LoyalTails appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Conduira part of CIE's startup portfolio?",
+        "answer": "Yes, Conduira appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Mezyn Initiatives part of CIE's startup portfolio?",
+        "answer": "Yes, Mezyn Initiatives appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Tutorials Corner part of CIE's startup portfolio?",
+        "answer": "Yes, Tutorials Corner appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Fixcell part of CIE's startup portfolio?",
+        "answer": "Yes, Fixcell appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is IN-Med Prognostics part of CIE's startup portfolio?",
+        "answer": "Yes, IN-Med Prognostics appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Kritsnam part of CIE's startup portfolio?",
+        "answer": "Yes, Kritsnam appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Survey Copter part of CIE's startup portfolio?",
+        "answer": "Yes, Survey Copter appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Biofaba part of CIE's startup portfolio?",
+        "answer": "Yes, Biofaba appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Kitabi Keeda part of CIE's startup portfolio?",
+        "answer": "Yes, Kitabi Keeda appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Cashless Bazar part of CIE's startup portfolio?",
+        "answer": "Yes, Cashless Bazar appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is CSCC Labs part of CIE's startup portfolio?",
+        "answer": "Yes, CSCC Labs appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Mathmaterate part of CIE's startup portfolio?",
+        "answer": "Yes, Mathmaterate appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Pragati part of CIE's startup portfolio?",
+        "answer": "Yes, Pragati appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is NanoHealth part of CIE's startup portfolio?",
+        "answer": "Yes, NanoHealth appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Sunfox part of CIE's startup portfolio?",
+        "answer": "Yes, Sunfox appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Edgeforce part of CIE's startup portfolio?",
+        "answer": "Yes, Edgeforce appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is Zaggle Media part of CIE's startup portfolio?",
+        "answer": "Yes, Zaggle Media appears on CIE's official startup portfolio listing."
+      },
+      {
+        "question": "Is CometLabs part of CIE's Avishkar portfolio?",
+        "answer": "Yes, CometLabs is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is EmbedSense part of CIE's Avishkar portfolio?",
+        "answer": "Yes, EmbedSense is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is NextMeet part of CIE's Avishkar portfolio?",
+        "answer": "Yes, NextMeet is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Machstatz part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Machstatz is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is IPHawk part of CIE's Avishkar portfolio?",
+        "answer": "Yes, IPHawk is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Nexmatics part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Nexmatics is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Docturnal part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Docturnal is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is NicheAI part of CIE's Avishkar portfolio?",
+        "answer": "Yes, NicheAI is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Endless Robotics part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Endless Robotics is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Metafact part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Metafact is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Fabulyst part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Fabulyst is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Revos part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Revos is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Hyrelabs part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Hyrelabs is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Scholr part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Scholr is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Mashinga part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Mashinga is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is Answerwise part of CIE's Avishkar portfolio?",
+        "answer": "Yes, Answerwise is listed on CIE's official Avishkar (Deeptech) portfolio page."
+      },
+      {
+        "question": "Is PLEBC part of CIE's OJAS portfolio?",
+        "answer": "Yes, PLEBC is listed on CIE's official OJAS MedTech portfolio page."
+      },
+      {
+        "question": "Is Altor Smart Helmet part of CIE's OJAS portfolio?",
+        "answer": "Yes, Altor Smart Helmet is listed on CIE's official OJAS MedTech portfolio page."
+      },
+      {
+        "question": "Is Soujhe part of CIE's OJAS portfolio?",
+        "answer": "Yes, Soujhe is listed on CIE's official OJAS MedTech portfolio page."
+      },
+      {
+        "question": "Is Sparc Life part of CIE's OJAS portfolio?",
+        "answer": "Yes, Sparc Life is listed on CIE's official OJAS MedTech portfolio page."
+      },
+      {
+        "question": "Is Choira a MediaTech portfolio startup?",
+        "answer": "Yes, Choira is listed under CIE's MediaTech portfolio."
+      },
+      {
+        "question": "Is NeuralSync a MediaTech portfolio startup?",
+        "answer": "Yes, NeuralSync is listed under CIE's MediaTech portfolio."
+      },
+      {
+        "question": "Which CIE vertical is CometLabs associated with?",
+        "answer": "CometLabs is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is EmbedSense associated with?",
+        "answer": "EmbedSense is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is NextMeet associated with?",
+        "answer": "NextMeet is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Machstatz associated with?",
+        "answer": "Machstatz is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is IPHawk associated with?",
+        "answer": "IPHawk is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Nexmatics associated with?",
+        "answer": "Nexmatics is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Docturnal associated with?",
+        "answer": "Docturnal is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is NicheAI associated with?",
+        "answer": "NicheAI is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Endless Robotics associated with?",
+        "answer": "Endless Robotics is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Metafact associated with?",
+        "answer": "Metafact is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Fabulyst associated with?",
+        "answer": "Fabulyst is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Revos associated with?",
+        "answer": "Revos is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Hyrelabs associated with?",
+        "answer": "Hyrelabs is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Scholr associated with?",
+        "answer": "Scholr is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Mashinga associated with?",
+        "answer": "Mashinga is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Answerwise associated with?",
+        "answer": "Answerwise is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is DreamVu associated with?",
+        "answer": "DreamVu is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Xmachines associated with?",
+        "answer": "Xmachines is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is DaveAI (Dave.ai) associated with?",
+        "answer": "DaveAI (Dave.ai) is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Sastra Robotics associated with?",
+        "answer": "Sastra Robotics is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Instoried associated with?",
+        "answer": "Instoried is associated with CIE's Avishkar (Deeptech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is PLEBC associated with?",
+        "answer": "PLEBC is associated with CIE's OJAS (MedTech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Altor Smart Helmet associated with?",
+        "answer": "Altor Smart Helmet is associated with CIE's OJAS (MedTech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Soujhe associated with?",
+        "answer": "Soujhe is associated with CIE's OJAS (MedTech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Sparc Life associated with?",
+        "answer": "Sparc Life is associated with CIE's OJAS (MedTech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Logy.AI associated with?",
+        "answer": "Logy.AI is associated with CIE's OJAS (MedTech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Eskin Doctor associated with?",
+        "answer": "Eskin Doctor is associated with CIE's OJAS (MedTech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Astromeda associated with?",
+        "answer": "Astromeda is associated with CIE's OJAS (MedTech) vertical."
+      },
+      {
+        "question": "Which CIE vertical is Joly AI associated with?",
+        "answer": "Joly AI is associated with CIE's MediaTech accelerator vertical."
+      },
+      {
+        "question": "Which CIE vertical is Contelligenz associated with?",
+        "answer": "Contelligenz is associated with CIE's MediaTech accelerator vertical."
+      },
+      {
+        "question": "Which CIE vertical is Choira associated with?",
+        "answer": "Choira is associated with CIE's MediaTech accelerator vertical."
+      },
+      {
+        "question": "Which CIE vertical is NeuralSync associated with?",
+        "answer": "NeuralSync is associated with CIE's MediaTech accelerator vertical."
+      },
+      {
+        "question": "How many startups are listed under CIE's Avishkar portfolio page?",
+        "answer": "CIE's Avishkar portfolio page lists 21 named startups."
+      },
+      {
+        "question": "How many startups are listed under CIE's OJAS portfolio page?",
+        "answer": "CIE's OJAS portfolio page lists 7 named startups."
+      },
+      {
+        "question": "How many startups are listed under CIE's MediaTech portfolio page?",
+        "answer": "CIE's MediaTech portfolio page lists 4 named startups."
+      },
+      {
+        "question": "How many startups appear in CIE's general portfolio listing?",
+        "answer": "CIE's general “Our Startups” portfolio listing names 47 additional companies beyond the Avishkar, OJAS, and MediaTech verticals."
+      }
+    ],
+    "Impact": [
+      {
+        "question": "How many startups has CIE supported in total?",
+        "answer": "CIE reports 400+ startups facilitated cumulatively; some 2024 editions cite 450+."
+      },
+      {
+        "question": "How many entrepreneurs has CIE engaged?",
+        "answer": "CIE has engaged 10,000+ entrepreneurs through its programs and outreach."
+      },
+      {
+        "question": "How much has CIE invested directly in startups?",
+        "answer": "CIE reports roughly ₹6 crore invested directly across 30 startups (as of an October 2022 snapshot); a 2026 snapshot cites ₹15 Cr+."
+      },
+      {
+        "question": "How many jobs has CIE's portfolio created?",
+        "answer": "CIE reports 2,500+ jobs created across its startup portfolio."
+      },
+      {
+        "question": "What is CIE's combined portfolio valuation?",
+        "answer": "CIE reports a combined portfolio valuation exceeding ₹800 crore (October 2022 snapshot)."
+      },
+      {
+        "question": "How many startups does Tracxn track for CIE?",
+        "answer": "Third-party platform Tracxn tracks 139 CIE portfolio companies."
+      },
+      {
+        "question": "How many countries does CIE's tracked portfolio span?",
+        "answer": "According to Tracxn, CIE's portfolio spans 6 countries."
+      },
+      {
+        "question": "How many exits has CIE's portfolio recorded?",
+        "answer": "Tracxn records 8 portfolio exits for CIE as of its most recent reporting."
+      },
+      {
+        "question": "How many investors have co-invested in CIE's portfolio?",
+        "answer": "79 investors have invested in CIE portfolio companies following CIE's own initial investment, per Tracxn."
+      },
+      {
+        "question": "Who are CIE's most frequent co-investors?",
+        "answer": "Mumbai Angels and the IIITH Seed Fund are each recorded as co-investing in two CIE portfolio companies."
+      },
+      {
+        "question": "What proportion of CIE's tracked portfolio is enterprise-focused?",
+        "answer": "77 of CIE's 139 Tracxn-tracked portfolio companies are enterprise (B2B) focused."
+      },
+      {
+        "question": "What proportion of CIE's tracked portfolio is SaaS?",
+        "answer": "At least 32 of CIE's Tracxn-tracked portfolio companies are SaaS-focused."
+      },
+      {
+        "question": "What was CIE's most recent tracked investment?",
+        "answer": "Tracxn records CloudWorx as CIE's most recent first-time investment, and DaveAI as its most recent follow-on investment."
+      },
+      {
+        "question": "What funding did CloudWorx raise?",
+        "answer": "CloudWorx raised a seed round of approximately $139,000 in August 2022, with SucSEED Indovation and IIIT Hyderabad participating."
+      },
+      {
+        "question": "What funding did Hirex.ai raise?",
+        "answer": "Hirex.ai raised a seed round from the SucSEED Indovation Fund with CIE IIIT Hyderabad's participation, reported September 2022."
+      },
+      {
+        "question": "What recognition did Saukhyam/Anju Bisht receive?",
+        "answer": "Anju Bisht was honoured by NITI Aayog as one of 75 “Women Transforming India” for her reusable menstrual pad innovation, linked to CIE's portfolio."
+      },
+      {
+        "question": "What award did AuthBase win?",
+        "answer": "AuthBase won ‘Most Innovative Product of the Year 2020’ at DSCI's Annual Information Security Summit."
+      },
+      {
+        "question": "What award did Arka Aerospace win?",
+        "answer": "Arka Aerospace won the TDF-DRDO ‘Dare to Dream 3.0’ award at DefExpo 2022."
+      },
+      {
+        "question": "What did Marut Drones demonstrate, and to whom?",
+        "answer": "Marut Drones demonstrated its AG 365 Agri Multi-Utility Drone Platform to Prime Minister Narendra Modi."
+      },
+      {
+        "question": "What grant did Fupro Innovations receive?",
+        "answer": "Fupro Innovations, an OJAS startup, received a BIRAC Biotechnology Ignition Grant (BIG) in 2019."
+      },
+      {
+        "question": "How many startup/research-lab engagements does CIE report at any given time?",
+        "answer": "CIE reports active engagement with 37+ startups and research labs at any given time (October 2022 snapshot; 40+ by April 2026)."
+      },
+      {
+        "question": "What funding figure did CIE report in its April 2026 newsletter?",
+        "answer": "CIE's April 2026 newsletter reported over ₹200 crore in external funds raised by its portfolio, and ₹15 crore+ invested directly."
+      },
+      {
+        "question": "What funding figure did CIE report in its early-2024 newsletters?",
+        "answer": "CIE's early-2024 newsletters reported that its 450+ housed startups had collectively raised about ₹250+ crore in funding."
+      },
+      {
+        "question": "How many years has CIE operated as of its 2024 reporting?",
+        "answer": "CIE's early-2024 newsletters describe 15 years of operation, having launched in 2008."
+      },
+      {
+        "question": "What is the average seed round size among CIE's Tracxn-tracked seed investments?",
+        "answer": "Tracxn records 10 seed-stage investments by CIE with an average round size of about $33,800."
+      },
+      {
+        "question": "What geographic split does Tracxn report for CIE's investments?",
+        "answer": "Tracxn reports 10 investments in India and 1 in the United States among CIE's tracked deals, with the wider portfolio spanning 6 countries."
+      }
+    ],
+    "Partnerships": [
+      {
+        "question": "What is CIE's relationship with Arka Media Works?",
+        "answer": "CIE's relationship with Arka Media Works: joint operator of the MediaTech Accelerator, with CEO Shobhu Yarlagadda as Chief Mentor."
+      },
+      {
+        "question": "What is CIE's relationship with Meta / MeitY Startup Hub?",
+        "answer": "CIE's relationship with Meta / MeitY Startup Hub: CIE is one of four implementation partners for the XR Startup Program, covering India's southern zone."
+      },
+      {
+        "question": "What is CIE's relationship with Maruti Suzuki?",
+        "answer": "CIE's relationship with Maruti Suzuki: innovation team engagement (April 2026) with CIE mobility, AI, automation, and sustainability startups."
+      },
+      {
+        "question": "What is CIE's relationship with VentureBlick (Singapore)?",
+        "answer": "CIE's relationship with VentureBlick (Singapore): an MoU helping CIE medtech startups build connections into Southeast Asia via South Korea's K-Medihub."
+      },
+      {
+        "question": "What is CIE's relationship with Adani Group?",
+        "answer": "CIE's relationship with Adani Group: Adani Group North America's CEO visited CIE with his team in October 2021."
+      },
+      {
+        "question": "What is CIE's relationship with Pernod Ricard India Foundation?",
+        "answer": "CIE's relationship with Pernod Ricard India Foundation: partner for the COVID Hack accelerator (2020) and the PRIF Social Incubator for Women."
+      },
+      {
+        "question": "What is CIE's relationship with Microsoft?",
+        "answer": "CIE's relationship with Microsoft: delivered a GenAI community session with the Azure Society of Excellence."
+      },
+      {
+        "question": "What is CIE's relationship with Silicon Labs?",
+        "answer": "CIE's relationship with Silicon Labs: partnered with IIIT-H to launch a campus-wide Wi-SUN network for IoT and smart-city research."
+      },
+      {
+        "question": "What is CIE's relationship with Novartis?",
+        "answer": "CIE's relationship with Novartis: hosted a 3-day MedTech Hackathon with CIE in 2018."
+      },
+      {
+        "question": "What is CIE's relationship with State Bank of India (SBI)?",
+        "answer": "CIE's relationship with State Bank of India (SBI): sponsored InCube, a startup lounge launched at CIE in 2019."
+      },
+      {
+        "question": "What is CIE's relationship with TiE Hyderabad?",
+        "answer": "CIE's relationship with TiE Hyderabad: signed an MoU with IIIT-H to launch a Deep Tech Special Interest Group in 2019."
+      },
+      {
+        "question": "What is CIE's relationship with Headstart Network (Hyderabad Chapter)?",
+        "answer": "CIE's relationship with Headstart Network (Hyderabad Chapter): signed an MoU with CIE and MUST Research for an AI Product Development Bootcamp in 2021."
+      },
+      {
+        "question": "What is CIE's relationship with Indian Angel Network (IAN)?",
+        "answer": "CIE's relationship with Indian Angel Network (IAN): led funding rounds for portfolio startups Flatpebble and PlusPin in 2019."
+      },
+      {
+        "question": "What is CIE's relationship with Data Security Council of India (DSCI)?",
+        "answer": "CIE's relationship with Data Security Council of India (DSCI): recognised portfolio startup AuthBase with its Most Innovative Product award in 2020."
+      },
+      {
+        "question": "What is CIE's relationship with BioAsia?",
+        "answer": "CIE's relationship with BioAsia: CIE has partnered with and co-sponsored startup stage awards at BioAsia since 2020."
+      },
+      {
+        "question": "What is CIE's relationship with Royal Academy of Engineering (UK)?",
+        "answer": "CIE's relationship with Royal Academy of Engineering (UK): announced a 2024 collaboration opening a pathway for Indian startups into the UK market."
+      },
+      {
+        "question": "What is CIE's relationship with Denso?",
+        "answer": "CIE's relationship with Denso: Denso's leadership team visited CIE in April 2024 to see research translating into startups."
+      },
+      {
+        "question": "What is CIE's relationship with AIG?",
+        "answer": "CIE's relationship with AIG: IIIT Hyderabad partnered with AIG on AI/ML and computer-vision technology in August 2024."
+      },
+      {
+        "question": "What is CIE's relationship with Qualcomm Technologies?",
+        "answer": "CIE's relationship with Qualcomm Technologies: provided a $186,000 grant to IIIT-H for Edge AI research, announced March 2024."
+      },
+      {
+        "question": "What is CIE's relationship with EPAM?",
+        "answer": "CIE's relationship with EPAM: AIC-IIITH selected 10 greentech startups for the EPAM Social Impact Innovation Programme in 2024."
+      },
+      {
+        "question": "How is CIE connected to Arka Media Works?",
+        "answer": "CIE is connected to Arka Media Works as follows: joint operator of the MediaTech Accelerator, with CEO Shobhu Yarlagadda as Chief Mentor."
+      },
+      {
+        "question": "How is CIE connected to Meta / MeitY Startup Hub?",
+        "answer": "CIE is connected to Meta / MeitY Startup Hub as follows: CIE is one of four implementation partners for the XR Startup Program, covering India's southern zone."
+      },
+      {
+        "question": "How is CIE connected to Maruti Suzuki?",
+        "answer": "CIE is connected to Maruti Suzuki as follows: innovation team engagement (April 2026) with CIE mobility, AI, automation, and sustainability startups."
+      },
+      {
+        "question": "How is CIE connected to VentureBlick (Singapore)?",
+        "answer": "CIE is connected to VentureBlick (Singapore) as follows: an MoU helping CIE medtech startups build connections into Southeast Asia via South Korea's K-Medihub."
+      },
+      {
+        "question": "How is CIE connected to Adani Group?",
+        "answer": "CIE is connected to Adani Group as follows: Adani Group North America's CEO visited CIE with his team in October 2021."
+      },
+      {
+        "question": "How is CIE connected to Pernod Ricard India Foundation?",
+        "answer": "CIE is connected to Pernod Ricard India Foundation as follows: partner for the COVID Hack accelerator (2020) and the PRIF Social Incubator for Women."
+      },
+      {
+        "question": "How is CIE connected to Microsoft?",
+        "answer": "CIE is connected to Microsoft as follows: delivered a GenAI community session with the Azure Society of Excellence."
+      },
+      {
+        "question": "How is CIE connected to Silicon Labs?",
+        "answer": "CIE is connected to Silicon Labs as follows: partnered with IIIT-H to launch a campus-wide Wi-SUN network for IoT and smart-city research."
+      },
+      {
+        "question": "How is CIE connected to Novartis?",
+        "answer": "CIE is connected to Novartis as follows: hosted a 3-day MedTech Hackathon with CIE in 2018."
+      },
+      {
+        "question": "How is CIE connected to State Bank of India (SBI)?",
+        "answer": "CIE is connected to State Bank of India (SBI) as follows: sponsored InCube, a startup lounge launched at CIE in 2019."
+      },
+      {
+        "question": "How is CIE connected to TiE Hyderabad?",
+        "answer": "CIE is connected to TiE Hyderabad as follows: signed an MoU with IIIT-H to launch a Deep Tech Special Interest Group in 2019."
+      },
+      {
+        "question": "How is CIE connected to Headstart Network (Hyderabad Chapter)?",
+        "answer": "CIE is connected to Headstart Network (Hyderabad Chapter) as follows: signed an MoU with CIE and MUST Research for an AI Product Development Bootcamp in 2021."
+      },
+      {
+        "question": "How is CIE connected to Indian Angel Network (IAN)?",
+        "answer": "CIE is connected to Indian Angel Network (IAN) as follows: led funding rounds for portfolio startups Flatpebble and PlusPin in 2019."
+      },
+      {
+        "question": "How is CIE connected to Data Security Council of India (DSCI)?",
+        "answer": "CIE is connected to Data Security Council of India (DSCI) as follows: recognised portfolio startup AuthBase with its Most Innovative Product award in 2020."
+      },
+      {
+        "question": "How is CIE connected to BioAsia?",
+        "answer": "CIE is connected to BioAsia as follows: CIE has partnered with and co-sponsored startup stage awards at BioAsia since 2020."
+      },
+      {
+        "question": "How is CIE connected to Royal Academy of Engineering (UK)?",
+        "answer": "CIE is connected to Royal Academy of Engineering (UK) as follows: announced a 2024 collaboration opening a pathway for Indian startups into the UK market."
+      },
+      {
+        "question": "How is CIE connected to Denso?",
+        "answer": "CIE is connected to Denso as follows: Denso's leadership team visited CIE in April 2024 to see research translating into startups."
+      },
+      {
+        "question": "How is CIE connected to AIG?",
+        "answer": "CIE is connected to AIG as follows: IIIT Hyderabad partnered with AIG on AI/ML and computer-vision technology in August 2024."
+      },
+      {
+        "question": "How is CIE connected to Qualcomm Technologies?",
+        "answer": "CIE is connected to Qualcomm Technologies as follows: provided a $186,000 grant to IIIT-H for Edge AI research, announced March 2024."
+      },
+      {
+        "question": "How is CIE connected to EPAM?",
+        "answer": "CIE is connected to EPAM as follows: AIC-IIITH selected 10 greentech startups for the EPAM Social Impact Innovation Programme in 2024."
+      }
+    ],
+    "Newsletter": [
+      {
+        "question": "What did CIE report in its June 2018 newsletter?",
+        "answer": "CIE completed 10 years, marking a decade of innovation since its 2008 founding."
+      },
+      {
+        "question": "What did CIE report in its July 2018 newsletter?",
+        "answer": "CIE hosted a 3-day MedTech Hackathon at Novartis."
+      },
+      {
+        "question": "What did CIE report in its August 2018 newsletter?",
+        "answer": "IIIT Hyderabad and MCEME jointly conducted a conference on AI & Cognitive Computing for military technology."
+      },
+      {
+        "question": "What did CIE report in its September 2018 newsletter?",
+        "answer": "IIIT Hyderabad celebrated its 20th anniversary."
+      },
+      {
+        "question": "What did CIE report in its October 2018 newsletter?",
+        "answer": "CIE conducted a demo day for its Avishkar and MedTech accelerator startups."
+      },
+      {
+        "question": "What did CIE report in its January 2019 newsletter?",
+        "answer": "OJAS startup Fupro Innovations was awarded a Biotechnology Ignition Grant (BIG) by BIRAC."
+      },
+      {
+        "question": "What did CIE report in its February 2019 newsletter?",
+        "answer": "CIE launched OJAS MedTech Bio-NEST, supported by BIRAC and the Government of Telangana."
+      },
+      {
+        "question": "What did CIE report in its March 2019 newsletter?",
+        "answer": "Portfolio startup Flatpebble raised a bridge round led by the Indian Angel Network."
+      },
+      {
+        "question": "What did CIE report in its April 2019 newsletter?",
+        "answer": "Prof. C. V. Jawahar took charge as Dean of Research & Development at IIIT Hyderabad."
+      },
+      {
+        "question": "What did CIE report in its June 2019 newsletter?",
+        "answer": "CIE launched InCube, a startup lounge sponsored by SBI."
+      },
+      {
+        "question": "What did CIE report in its August 2019 newsletter?",
+        "answer": "CIE organised a Demo Day featuring 13 accelerator-cohort startups."
+      },
+      {
+        "question": "What did CIE report in its September 2019 newsletter?",
+        "answer": "Portfolio startup PlusPin raised ₹5.25 crore in a round led by the Indian Angel Network."
+      },
+      {
+        "question": "What did CIE report in its October 2019 newsletter?",
+        "answer": "IIIT Hyderabad and TiE-Hyderabad signed an MoU to launch a Deep Tech Special Interest Group."
+      },
+      {
+        "question": "What did CIE report in its December 2019 newsletter?",
+        "answer": "Applications opened for CIE's new Social Impact Tech Incubator."
+      },
+      {
+        "question": "What did CIE report in its January 2020 newsletter?",
+        "answer": "Rizel Automotive, IP Hawk, and Pichain were selected for the 10th Avishkar cohort."
+      },
+      {
+        "question": "What did CIE report in its February 2020 newsletter?",
+        "answer": "CIE partnered with BioAsia 2020 and co-sponsored startup stage awards."
+      },
+      {
+        "question": "What did CIE report in its April 2020 newsletter?",
+        "answer": "CIE backed 11 startups with funding during its “Unpitch” event."
+      },
+      {
+        "question": "What did CIE report in its May 2020 newsletter?",
+        "answer": "CIE and the Pernod Ricard India Foundation announced shortlisted startups for a COVID Hack accelerator."
+      },
+      {
+        "question": "What did CIE report in its June 2020 newsletter?",
+        "answer": "CIE opened applications for the 11th Avishkar cohort and 6th OJAS cohort."
+      },
+      {
+        "question": "What did CIE report in its July 2020 newsletter?",
+        "answer": "CIE reopened its physical doors under pandemic safety protocols."
+      },
+      {
+        "question": "What did CIE report in its September 2020 newsletter?",
+        "answer": "FICCI FLO Hyderabad Chapter partnered with CIE to unveil the FLO Incubator@CIE."
+      },
+      {
+        "question": "What did CIE report in its November 2020 newsletter?",
+        "answer": "Portfolio startup Instoried raised $1 million in Pre-Series A funding."
+      },
+      {
+        "question": "What did CIE report in its December 2020 newsletter?",
+        "answer": "AuthBase won Most Innovative Product of the Year 2020 at DSCI's Annual Information Security Summit."
+      },
+      {
+        "question": "What did CIE report in its January 2021 newsletter?",
+        "answer": "CIE and Headstart Hyderabad signed an MoU with MUST Research for an AI Product Development Bootcamp."
+      },
+      {
+        "question": "What did CIE report in its February 2021 newsletter?",
+        "answer": "15 deep-tech startups were featured at the Deeptech Startup Showcase during IIIT-H's R&D showcase."
+      },
+      {
+        "question": "What did CIE report in its May 2021 newsletter?",
+        "answer": "CIE partnered with the SucSEED Indovation Fund to invest in early-stage deep-tech startups."
+      },
+      {
+        "question": "What did CIE report in its August 2021 newsletter?",
+        "answer": "MeitY directly invested in two startups seeded from IIIT-H research."
+      },
+      {
+        "question": "What did CIE report in its September 2021 newsletter?",
+        "answer": "NITI Aayog's AIM Mission Director and MeitY's Joint Secretary both visited IIIT-H."
+      },
+      {
+        "question": "What did CIE report in its October 2021 newsletter?",
+        "answer": "Adani Group North America's CEO visited CIE with his team."
+      },
+      {
+        "question": "What did CIE report in its November 2021 newsletter?",
+        "answer": "CIE received ₹5 crore from DPIIT and was selected for DST's NIDHI MediaTech accelerator."
+      },
+      {
+        "question": "What did CIE report in its February 2022 newsletter?",
+        "answer": "CIE and Arka Media Works jointly announced the MediaTech Startup Accelerator."
+      },
+      {
+        "question": "What did CIE report in its August 2022 newsletter?",
+        "answer": "Portfolio startup CloudWorx raised a seed round of about $139,000."
+      },
+      {
+        "question": "What did CIE report in its September 2022 newsletter?",
+        "answer": "Portfolio startup Hirex.ai raised a seed round from the SucSEED Indovation Fund."
+      },
+      {
+        "question": "What did CIE report in its October 2022 newsletter?",
+        "answer": "CIE hosted an XR Startup Program roadshow in Bangalore as a Meta/MeitY implementation partner."
+      },
+      {
+        "question": "What did CIE report in its January 2024 newsletter?",
+        "answer": "CIE hosted a Mentor Café on Winning Enterprise Customers; Prof. Jhunjhunwala and Vani Kola visited CIE."
+      },
+      {
+        "question": "What did CIE report in its March 2024 newsletter?",
+        "answer": "CIE announced its Royal Academy of Engineering collaboration; IIIT-H received a $186,000 Qualcomm grant."
+      },
+      {
+        "question": "What did CIE report in its April 2024 newsletter?",
+        "answer": "Denso's leadership team visited CIE-IIITH."
+      },
+      {
+        "question": "What did CIE report in its May 2024 newsletter?",
+        "answer": "CIE hosted the Avishkar Summer Cohort 2024 pitching event with 19 startups from 193+ applicants."
+      },
+      {
+        "question": "What did CIE report in its August 2024 newsletter?",
+        "answer": "IIIT Hyderabad partnered with AIG on AI/ML and computer-vision technology."
+      },
+      {
+        "question": "What did CIE report in its November 2024 newsletter?",
+        "answer": "CIE hosted the Avishkar Winter Cohort 2024 pitching event with 21 startups from 200+ applications."
+      },
+      {
+        "question": "What did CIE report in its April 2026 newsletter?",
+        "answer": "CIE hosted Maruti Suzuki's innovation team; portfolio startup TakeMe2Space rescheduled its MOI-1A satellite launch onto SpaceX Falcon 9."
+      },
+      {
+        "question": "What notable event took place at CIE around June 2018?",
+        "answer": "CIE completed 10 years, marking a decade of innovation since its 2008 founding."
+      },
+      {
+        "question": "What notable event took place at CIE around July 2018?",
+        "answer": "CIE hosted a 3-day MedTech Hackathon at Novartis."
+      },
+      {
+        "question": "What notable event took place at CIE around August 2018?",
+        "answer": "IIIT Hyderabad and MCEME jointly conducted a conference on AI & Cognitive Computing for military technology."
+      },
+      {
+        "question": "What notable event took place at CIE around September 2018?",
+        "answer": "IIIT Hyderabad celebrated its 20th anniversary."
+      },
+      {
+        "question": "What notable event took place at CIE around October 2018?",
+        "answer": "CIE conducted a demo day for its Avishkar and MedTech accelerator startups."
+      },
+      {
+        "question": "What notable event took place at CIE around January 2019?",
+        "answer": "OJAS startup Fupro Innovations was awarded a Biotechnology Ignition Grant (BIG) by BIRAC."
+      },
+      {
+        "question": "What notable event took place at CIE around February 2019?",
+        "answer": "CIE launched OJAS MedTech Bio-NEST, supported by BIRAC and the Government of Telangana."
+      },
+      {
+        "question": "What notable event took place at CIE around March 2019?",
+        "answer": "Portfolio startup Flatpebble raised a bridge round led by the Indian Angel Network."
+      },
+      {
+        "question": "What notable event took place at CIE around April 2019?",
+        "answer": "Prof. C. V. Jawahar took charge as Dean of Research & Development at IIIT Hyderabad."
+      },
+      {
+        "question": "What notable event took place at CIE around June 2019?",
+        "answer": "CIE launched InCube, a startup lounge sponsored by SBI."
+      },
+      {
+        "question": "What notable event took place at CIE around August 2019?",
+        "answer": "CIE organised a Demo Day featuring 13 accelerator-cohort startups."
+      },
+      {
+        "question": "What notable event took place at CIE around September 2019?",
+        "answer": "Portfolio startup PlusPin raised ₹5.25 crore in a round led by the Indian Angel Network."
+      },
+      {
+        "question": "What notable event took place at CIE around October 2019?",
+        "answer": "IIIT Hyderabad and TiE-Hyderabad signed an MoU to launch a Deep Tech Special Interest Group."
+      },
+      {
+        "question": "What notable event took place at CIE around December 2019?",
+        "answer": "Applications opened for CIE's new Social Impact Tech Incubator."
+      },
+      {
+        "question": "What notable event took place at CIE around January 2020?",
+        "answer": "Rizel Automotive, IP Hawk, and Pichain were selected for the 10th Avishkar cohort."
+      },
+      {
+        "question": "What notable event took place at CIE around February 2020?",
+        "answer": "CIE partnered with BioAsia 2020 and co-sponsored startup stage awards."
+      },
+      {
+        "question": "What notable event took place at CIE around April 2020?",
+        "answer": "CIE backed 11 startups with funding during its “Unpitch” event."
+      },
+      {
+        "question": "What notable event took place at CIE around May 2020?",
+        "answer": "CIE and the Pernod Ricard India Foundation announced shortlisted startups for a COVID Hack accelerator."
+      },
+      {
+        "question": "What notable event took place at CIE around June 2020?",
+        "answer": "CIE opened applications for the 11th Avishkar cohort and 6th OJAS cohort."
+      },
+      {
+        "question": "What notable event took place at CIE around July 2020?",
+        "answer": "CIE reopened its physical doors under pandemic safety protocols."
+      },
+      {
+        "question": "What notable event took place at CIE around September 2020?",
+        "answer": "FICCI FLO Hyderabad Chapter partnered with CIE to unveil the FLO Incubator@CIE."
+      },
+      {
+        "question": "What notable event took place at CIE around November 2020?",
+        "answer": "Portfolio startup Instoried raised $1 million in Pre-Series A funding."
+      },
+      {
+        "question": "What notable event took place at CIE around December 2020?",
+        "answer": "AuthBase won Most Innovative Product of the Year 2020 at DSCI's Annual Information Security Summit."
+      },
+      {
+        "question": "What notable event took place at CIE around January 2021?",
+        "answer": "CIE and Headstart Hyderabad signed an MoU with MUST Research for an AI Product Development Bootcamp."
+      },
+      {
+        "question": "What notable event took place at CIE around February 2021?",
+        "answer": "15 deep-tech startups were featured at the Deeptech Startup Showcase during IIIT-H's R&D showcase."
+      },
+      {
+        "question": "What notable event took place at CIE around May 2021?",
+        "answer": "CIE partnered with the SucSEED Indovation Fund to invest in early-stage deep-tech startups."
+      },
+      {
+        "question": "What notable event took place at CIE around August 2021?",
+        "answer": "MeitY directly invested in two startups seeded from IIIT-H research."
+      },
+      {
+        "question": "What notable event took place at CIE around September 2021?",
+        "answer": "NITI Aayog's AIM Mission Director and MeitY's Joint Secretary both visited IIIT-H."
+      },
+      {
+        "question": "What notable event took place at CIE around October 2021?",
+        "answer": "Adani Group North America's CEO visited CIE with his team."
+      },
+      {
+        "question": "What notable event took place at CIE around November 2021?",
+        "answer": "CIE received ₹5 crore from DPIIT and was selected for DST's NIDHI MediaTech accelerator."
+      },
+      {
+        "question": "What notable event took place at CIE around February 2022?",
+        "answer": "CIE and Arka Media Works jointly announced the MediaTech Startup Accelerator."
+      },
+      {
+        "question": "What notable event took place at CIE around August 2022?",
+        "answer": "Portfolio startup CloudWorx raised a seed round of about $139,000."
+      },
+      {
+        "question": "What notable event took place at CIE around September 2022?",
+        "answer": "Portfolio startup Hirex.ai raised a seed round from the SucSEED Indovation Fund."
+      },
+      {
+        "question": "What notable event took place at CIE around October 2022?",
+        "answer": "CIE hosted an XR Startup Program roadshow in Bangalore as a Meta/MeitY implementation partner."
+      },
+      {
+        "question": "What notable event took place at CIE around January 2024?",
+        "answer": "CIE hosted a Mentor Café on Winning Enterprise Customers; Prof. Jhunjhunwala and Vani Kola visited CIE."
+      },
+      {
+        "question": "What notable event took place at CIE around March 2024?",
+        "answer": "CIE announced its Royal Academy of Engineering collaboration; IIIT-H received a $186,000 Qualcomm grant."
+      },
+      {
+        "question": "What notable event took place at CIE around April 2024?",
+        "answer": "Denso's leadership team visited CIE-IIITH."
+      },
+      {
+        "question": "What notable event took place at CIE around May 2024?",
+        "answer": "CIE hosted the Avishkar Summer Cohort 2024 pitching event with 19 startups from 193+ applicants."
+      },
+      {
+        "question": "What notable event took place at CIE around August 2024?",
+        "answer": "IIIT Hyderabad partnered with AIG on AI/ML and computer-vision technology."
+      },
+      {
+        "question": "What notable event took place at CIE around November 2024?",
+        "answer": "CIE hosted the Avishkar Winter Cohort 2024 pitching event with 21 startups from 200+ applications."
+      },
+      {
+        "question": "What notable event took place at CIE around April 2026?",
+        "answer": "CIE hosted Maruti Suzuki's innovation team; portfolio startup TakeMe2Space rescheduled its MOI-1A satellite launch onto SpaceX Falcon 9."
+      }
+    ],
+    "Social Media": [
+      {
+        "question": "What is CIE's LinkedIn handle?",
+        "answer": "CIE's LinkedIn page is linkedin.com/company/cieatiiithyd, with 5,900+ followers as of mid-2026."
+      },
+      {
+        "question": "What is CIE's Twitter/X handle?",
+        "answer": "CIE's Twitter/X handle is @cieatiiithyd."
+      },
+      {
+        "question": "What is CIE's Instagram handle?",
+        "answer": "CIE's Instagram handle is @cieatiiithyd."
+      },
+      {
+        "question": "Does CIE have a Facebook page?",
+        "answer": "Yes, CIE's Facebook page is facebook.com/cieatiiithyd."
+      },
+      {
+        "question": "Does CIE have a YouTube channel?",
+        "answer": "Yes, CIE's YouTube channel covers startup stories, mentor sessions, and programme explainers."
+      },
+      {
+        "question": "What is B.Unplugged?",
+        "answer": "B.Unplugged is a CIE pitch event connecting AI startups with senior BFSI leaders from State Street, Wells Fargo, HSBC, JPMorgan Chase, and Goldman Sachs."
+      },
+      {
+        "question": "What kind of content does CIE post on LinkedIn?",
+        "answer": "CIE's LinkedIn posts include partner welcome announcements, cohort application calls, corporate-access events, and technical community recaps."
+      }
+    ],
+    "Channel Overview": [
+      {
+        "question": "What is CIE IIIT Hyderabad's YouTube channel handle?",
+        "answer": "CIE IIIT Hyderabad's YouTube handle is @CIEIIITHyderabad."
+      },
+      {
+        "question": "What is the URL of CIE's YouTube channel?",
+        "answer": "CIE's YouTube channel is at youtube.com/@CIEIIITHyderabad."
+      },
+      {
+        "question": "How many subscribers does CIE's YouTube channel have?",
+        "answer": "As of the data captured, CIE IIIT Hyderabad's YouTube channel has 451 subscribers."
+      },
+      {
+        "question": "How many videos are on CIE's YouTube channel?",
+        "answer": "CIE IIIT Hyderabad's YouTube channel hosts 142 videos in total."
+      },
+      {
+        "question": "What does CIE's YouTube channel description say?",
+        "answer": "The channel describes IIIT-Hyderabad as a leading research university that manages its innovation, entrepreneurial, and technology outreach through CIE, one of the largest academic technology incubators in India, focused on deep-tech startups seeded directly out of research."
+      },
+      {
+        "question": "How many startups does CIE's YouTube channel description say it houses?",
+        "answer": "The channel description states that CIE houses 80+ startups."
+      },
+      {
+        "question": "How many structured accelerators does CIE's YouTube description mention?",
+        "answer": "The description mentions three structured accelerators: one on deep tech, one on medtech, and one on social tech."
+      },
+      {
+        "question": "Does CIE's channel description mention engagement with the city startup ecosystem?",
+        "answer": "Yes, the description states CIE is “very actively engaged in the city startup ecosystem.”"
+      },
+      {
+        "question": "What tabs are visible on CIE's YouTube channel?",
+        "answer": "CIE's YouTube channel shows Home, Videos, Shorts, Live, Podcasts, and Playlists tabs."
+      },
+      {
+        "question": "Does CIE's YouTube channel have a Podcasts tab?",
+        "answer": "Yes, CIE's YouTube channel includes a dedicated Podcasts tab alongside Videos, Shorts, Live, and Playlists."
+      },
+      {
+        "question": "Does CIE post YouTube Shorts?",
+        "answer": "Yes, CIE's channel includes a Shorts shelf featuring short-form video content."
+      },
+      {
+        "question": "What kind of content mix does CIE's YouTube channel offer?",
+        "answer": "CIE's channel mixes founder interviews (often with NTV Business), incubator-operations education (FASTstart), summit highlights (Gen AI 2.0 Summit), founder conversation series (Fire Up!, Founder's Insight), and short-form clips (Shorts)."
+      },
+      {
+        "question": "Does CIE use its YouTube channel for incubator best-practice education?",
+        "answer": "Yes, its FASTstart Incubator Operations Education Series specifically shares incubator best practices, in partnership with organisations like NSRCEL IIMB and FORGE."
+      },
+      {
+        "question": "Does CIE use YouTube to cover its own milestones?",
+        "answer": "Yes, videos such as “Celebrated 16 Years of #Deeptech #Innovation with CIE IIIT-H” and the corresponding Short mark CIE's own institutional milestones."
+      },
+      {
+        "question": "Does CIE's YouTube content overlap with its newsletter content?",
+        "answer": "Yes, at least one Short, “News Letter March 2024,” is directly tied to a CIE newsletter edition, showing cross-promotion between formats."
+      }
+    ],
+    "Startup Interviews (NTV Business)": [
+      {
+        "question": "What is the NTV Business video about IPhipi?",
+        "answer": "The video, titled “IPhipi provides ai technologies to smart products — Future of AI — AI boom — Ntv Business,” AI technologies for smart products. It has 114 views on CIE's YouTube channel, posted 2 years ago."
+      },
+      {
+        "question": "Has CIE featured IPhipi in an NTV Business interview?",
+        "answer": "Yes, IPhipi was featured in an NTV Business interview video on CIE's YouTube channel, posted 2 years ago with 114 views."
+      },
+      {
+        "question": "What is the NTV Business video about XTraliving?",
+        "answer": "The video, titled “XTraliving founder Rishikesh Kumar Exclusive Interview - IIIT Hyd, NTV Business,” featured founder Rishikesh Kumar. It has 80 views on CIE's YouTube channel, posted 2 years ago."
+      },
+      {
+        "question": "Has CIE featured XTraliving in an NTV Business interview?",
+        "answer": "Yes, XTraliving was featured in an NTV Business interview video on CIE's YouTube channel, posted 2 years ago with 80 views."
+      },
+      {
+        "question": "What is the NTV Business video about Vyomik Drones?",
+        "answer": "The video, titled “Vyomik drones provides drone services in agricultural industry — Drone services in Telangana — Ntv Business,” drone services for the agricultural industry in Telangana. It has 53 views on CIE's YouTube channel, posted 2 years ago."
+      },
+      {
+        "question": "Has CIE featured Vyomik Drones in an NTV Business interview?",
+        "answer": "Yes, Vyomik Drones was featured in an NTV Business interview video on CIE's YouTube channel, posted 2 years ago with 53 views."
+      },
+      {
+        "question": "What is the NTV Business video about Pistar?",
+        "answer": "The video, titled “Pistar provides sensor mat — Pistar Founder Anis Fatima exclusive interview — Ntv Business,” featured founder Anis Fatima discussing Pistar's sensor mat technology. It has 29 views on CIE's YouTube channel, posted 2 years ago."
+      },
+      {
+        "question": "Has CIE featured Pistar in an NTV Business interview?",
+        "answer": "Yes, Pistar was featured in an NTV Business interview video on CIE's YouTube channel, posted 2 years ago with 29 views."
+      },
+      {
+        "question": "What is the NTV Business video about Astromeda?",
+        "answer": "The video, titled “Astromeda Director Rajaguru Nathan Exclusive Interview — Ntv Business,” featured Director Rajaguru Nathan. It has 92 views on CIE's YouTube channel, posted 2 years ago."
+      },
+      {
+        "question": "Has CIE featured Astromeda in an NTV Business interview?",
+        "answer": "Yes, Astromeda was featured in an NTV Business interview video on CIE's YouTube channel, posted 2 years ago with 92 views."
+      },
+      {
+        "question": "What is the NTV Business video about Hydroverse?",
+        "answer": "The video, titled “Exclusive Interview With Thomas David, Founder And CEO Of Hydroverse — Ntv Business,” featured Founder & CEO Thomas David. It has 57 views on CIE's YouTube channel, posted 2 years ago."
+      },
+      {
+        "question": "Has CIE featured Hydroverse in an NTV Business interview?",
+        "answer": "Yes, Hydroverse was featured in an NTV Business interview video on CIE's YouTube channel, posted 2 years ago with 57 views."
+      },
+      {
+        "question": "What is the NTV Business video about Chrogene Aarogyam Biotech?",
+        "answer": "The video, titled “Sickle Cell Eradication in Tribes — Chrogene Aarogyam biotech Pvt Ltd — Ntv Business,” covered sickle cell eradication work among tribal communities. It has 22 views on CIE's YouTube channel, posted 2 years ago."
+      },
+      {
+        "question": "Has CIE featured Chrogene Aarogyam Biotech in an NTV Business interview?",
+        "answer": "Yes, Chrogene Aarogyam Biotech was featured in an NTV Business interview video on CIE's YouTube channel, posted 2 years ago with 22 views."
+      },
+      {
+        "question": "What news channel co-produced CIE's startup founder interview series?",
+        "answer": "NTV Business co-produced a series of exclusive founder interviews featured on CIE's YouTube channel."
+      },
+      {
+        "question": "How many NTV Business interview videos appear on CIE's channel?",
+        "answer": "At least 7 NTV Business interview videos appear on CIE's YouTube channel, covering IPhipi, XTraliving, Vyomik Drones, Pistar, Astromeda, Hydroverse, and Chrogene Aarogyam Biotech."
+      },
+      {
+        "question": "What technology does Pistar work on?",
+        "answer": "Pistar works on sensor mat technology, as discussed by founder Anis Fatima in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "What does Vyomik Drones do?",
+        "answer": "Vyomik Drones provides drone services for the agricultural industry in Telangana, per its NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "What health issue does Chrogene Aarogyam Biotech's featured video address?",
+        "answer": "The video addresses sickle cell eradication efforts among tribal communities, linked to Chrogene Aarogyam Biotech Pvt Ltd."
+      },
+      {
+        "question": "Who founded Hydroverse?",
+        "answer": "Thomas David is the Founder and CEO of Hydroverse, featured in an exclusive NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "Who directs Astromeda?",
+        "answer": "Rajaguru Nathan is identified as Director of Astromeda in an NTV Business interview on CIE's YouTube channel."
+      },
+      {
+        "question": "Who founded XTraliving?",
+        "answer": "Rishikesh Kumar is identified as the founder of XTraliving in an exclusive NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "How many views does the IPhipi interview video have on CIE's channel?",
+        "answer": "The IPhipi interview video, “IPhipi provides ai technologies to smart products — Future of AI — AI boom — Ntv Business,” has 114 views, posted 2 years ago."
+      },
+      {
+        "question": "How many views does the XTraliving interview video have on CIE's channel?",
+        "answer": "The XTraliving interview video, “XTraliving founder Rishikesh Kumar Exclusive Interview - IIIT Hyd, NTV Business,” has 80 views, posted 2 years ago."
+      },
+      {
+        "question": "How many views does the Vyomik Drones interview video have on CIE's channel?",
+        "answer": "The Vyomik Drones interview video, “Vyomik drones provides drone services in agricultural industry — Drone services in Telangana — Ntv Business,” has 53 views, posted 2 years ago."
+      },
+      {
+        "question": "How many views does the Pistar interview video have on CIE's channel?",
+        "answer": "The Pistar interview video, “Pistar provides sensor mat — Pistar Founder Anis Fatima exclusive interview — Ntv Business,” has 29 views, posted 2 years ago."
+      },
+      {
+        "question": "How many views does the Astromeda interview video have on CIE's channel?",
+        "answer": "The Astromeda interview video, “Astromeda Director Rajaguru Nathan Exclusive Interview — Ntv Business,” has 92 views, posted 2 years ago."
+      },
+      {
+        "question": "How many views does the Hydroverse interview video have on CIE's channel?",
+        "answer": "The Hydroverse interview video, “Exclusive Interview With Thomas David, Founder And CEO Of Hydroverse — Ntv Business,” has 57 views, posted 2 years ago."
+      },
+      {
+        "question": "How many views does the Chrogene Aarogyam Biotech interview video have on CIE's channel?",
+        "answer": "The Chrogene Aarogyam Biotech interview video, “Sickle Cell Eradication in Tribes — Chrogene Aarogyam biotech Pvt Ltd — Ntv Business,” has 22 views, posted 2 years ago."
+      }
+    ],
+    "FASTstart Series": [
+      {
+        "question": "What does the FASTstart video “Setting Up a #Startup Incubator” cover?",
+        "answer": "This video covers how to set up a startup incubator, part of the FASTstart Incubator Operations Education Series. It has 811 views, posted 5 years ago."
+      },
+      {
+        "question": "What does the FASTstart video “Incubator Strategy & Operations | NSRCEL IIMB | FASTstart” cover?",
+        "answer": "This video covers incubator strategy and operations, produced with NSRCEL, IIM Bangalore's incubator. It has 448 views, posted 5 years ago."
+      },
+      {
+        "question": "What does the FASTstart video “Facilities and Administration at Startup Incubator | FASTstart | FORGE” cover?",
+        "answer": "This video covers facilities and administration considerations for running a startup incubator, produced with FORGE. It has 138 views, posted 4 years ago."
+      },
+      {
+        "question": "What does the FASTstart video “Fund Management and Finance Operations for Startup Incubators | FASTstart | CIE IIITH | NSRCEL IIMB” cover?",
+        "answer": "This video covers fund management and finance operations for startup incubators, a joint CIE IIITH and NSRCEL IIMB production. It has 250 views, posted 5 years ago."
+      },
+      {
+        "question": "What does the FASTstart video “Outreach and PR marketing for Incubators | AIC IIITH | FASTstart” cover?",
+        "answer": "This video covers outreach and PR marketing strategy for incubators, produced with AIC IIITH. It has 124 views, posted 5 years ago."
+      },
+      {
+        "question": "What does the FASTstart video “Technology Commercialization | IITM | FASTstart” cover?",
+        "answer": "This video covers technology commercialisation, produced with IIT Madras. It has 239 views, posted 5 years ago."
+      },
+      {
+        "question": "What is FASTstart?",
+        "answer": "FASTstart is an Incubator Operations Education Series produced by CIE IIIT Hyderabad, covering how to set up and run a startup incubator across topics like strategy, facilities, finance, outreach, and technology commercialisation."
+      },
+      {
+        "question": "Which institutions has CIE partnered with on the FASTstart series?",
+        "answer": "CIE has produced FASTstart episodes with NSRCEL (IIM Bangalore's incubator), FORGE, AIC-IIITH, and IIT Madras."
+      },
+      {
+        "question": "What is NSRCEL?",
+        "answer": "NSRCEL is IIM Bangalore's incubation centre, which co-produced multiple FASTstart episodes with CIE on incubator strategy, operations, and fund management."
+      },
+      {
+        "question": "How many FASTstart episodes appear on CIE's YouTube channel?",
+        "answer": "At least 6 FASTstart episodes appear on CIE's YouTube channel, covering incubator setup, strategy, facilities, finance, outreach, and technology commercialisation."
+      },
+      {
+        "question": "Which FASTstart episode has the most views?",
+        "answer": "“Setting Up a #Startup Incubator,” the FASTstart series opener, has the most views among the episodes captured, at 811 views."
+      },
+      {
+        "question": "Which FASTstart episode covers PR and marketing?",
+        "answer": "“Outreach and PR marketing for Incubators,” produced with AIC IIITH, covers this topic."
+      },
+      {
+        "question": "Which FASTstart episode was made with IIT Madras?",
+        "answer": "“Technology Commercialization | IITM | FASTstart” was produced in partnership with IIT Madras."
+      },
+      {
+        "question": "How many views does the FASTstart video “Setting Up a #Startup Incubator” have?",
+        "answer": "“Setting Up a #Startup Incubator” has 811 views, posted 5 years ago."
+      },
+      {
+        "question": "How many views does the FASTstart video “Incubator Strategy & Operations | NSRCEL IIMB | FASTstart” have?",
+        "answer": "“Incubator Strategy & Operations | NSRCEL IIMB | FASTstart” has 448 views, posted 5 years ago."
+      },
+      {
+        "question": "How many views does the FASTstart video “Facilities and Administration at Startup Incubator | FASTstart | FORGE” have?",
+        "answer": "“Facilities and Administration at Startup Incubator | FASTstart | FORGE” has 138 views, posted 4 years ago."
+      },
+      {
+        "question": "How many views does the FASTstart video “Fund Management and Finance Operations for Startup Incubators | FASTstart | CIE IIITH | NSRCEL IIMB” have?",
+        "answer": "“Fund Management and Finance Operations for Startup Incubators | FASTstart | CIE IIITH | NSRCEL IIMB” has 250 views, posted 5 years ago."
+      },
+      {
+        "question": "How many views does the FASTstart video “Outreach and PR marketing for Incubators | AIC IIITH | FASTstart” have?",
+        "answer": "“Outreach and PR marketing for Incubators | AIC IIITH | FASTstart” has 124 views, posted 5 years ago."
+      },
+      {
+        "question": "How many views does the FASTstart video “Technology Commercialization | IITM | FASTstart” have?",
+        "answer": "“Technology Commercialization | IITM | FASTstart” has 239 views, posted 5 years ago."
+      },
+      {
+        "question": "Which FASTstart episode covers fund management specifically?",
+        "answer": "“Fund Management and Finance Operations for Startup Incubators,” produced with NSRCEL IIMB, covers this topic specifically."
+      },
+      {
+        "question": "Which FASTstart episode covers facilities and administration?",
+        "answer": "“Facilities and Administration at Startup Incubator,” produced with FORGE, covers this topic."
+      }
+    ],
+    "Founder's Insight Series": [
+      {
+        "question": "What is “Fire Up!” on CIE's YouTube channel?",
+        "answer": "Fire Up! is a video interview series on CIE's YouTube channel featuring conversations on startup and business topics, such as “Gig Economy and the blur between Business Innovation and Talent Models” with Mohit Gulati."
+      },
+      {
+        "question": "Who is Mohit Gulati, as featured on CIE's channel?",
+        "answer": "Mohit Gulati is featured in the Fire Up! episode “Gig Economy and the blur between Business Innovation and Talent Models” on CIE's YouTube channel."
+      },
+      {
+        "question": "What is CIE's Founder's Insight series?",
+        "answer": "Founder's Insight is a video series on CIE's YouTube channel featuring startup founders discussing their businesses, including episodes with Siva of Indriyn and KK of Apxor."
+      },
+      {
+        "question": "What did the Founder's Insight episode with Siva of Indriyn cover?",
+        "answer": "The episode, titled “Leveraging data intelligence for customer value,” featured Siva of Indriyn discussing data intelligence for customer value."
+      },
+      {
+        "question": "What did the Founder's Insight episode with KK of Apxor cover?",
+        "answer": "The episode, titled “Product intelligence & The power of analytics helping startups,” featured KK of Apxor discussing product intelligence and analytics for startups."
+      },
+      {
+        "question": "What company is Apxor?",
+        "answer": "Apxor is a company featured in a CIE Founder's Insight episode about product intelligence and analytics, presented by its representative “KK.”"
+      },
+      {
+        "question": "What company is Indriyn?",
+        "answer": "Indriyn is a company featured in a CIE Founder's Insight episode about leveraging data intelligence for customer value, presented by its representative “Siva.”"
+      },
+      {
+        "question": "How many views does “Gig Economy and the blur between Business Innovation and Talent Models | Fire Up! with Mohit Gulati” have?",
+        "answer": "“Gig Economy and the blur between Business Innovation and Talent Models | Fire Up! with Mohit Gulati” has 169 views, posted 5 years ago."
+      },
+      {
+        "question": "How many views does “Leveraging data intelligence for customer value | Fire Up! Founder's Insight | Siva, Indriyn” have?",
+        "answer": "“Leveraging data intelligence for customer value | Fire Up! Founder's Insight | Siva, Indriyn” has 150 views, posted 6 years ago."
+      },
+      {
+        "question": "How many views does “Product intelligence & The power of analytics helping startups | Founder's Insight | KK, Apxor” have?",
+        "answer": "“Product intelligence & The power of analytics helping startups | Founder's Insight | KK, Apxor” has 281 views, posted 6 years ago."
+      }
+    ],
+    "Gen AI 2.0 Summit": [
+      {
+        "question": "What is the Gen AI 2.0 Summit?",
+        "answer": "The Gen AI 2.0 Summit is an event covered across multiple highlight videos on CIE's YouTube channel, showcasing top AI startups shaping the future."
+      },
+      {
+        "question": "How many Gen AI 2.0 Summit highlight videos are on CIE's channel?",
+        "answer": "At least 4 separate “Gen AI 2.0 Summit Highlights” videos appear on CIE's YouTube channel, each titled “Top AI Startups Shaping the Future.”"
+      },
+      {
+        "question": "What related event preceded the Gen AI 2.0 Summit on CIE's channel?",
+        "answer": "CIE's channel also hosts a video titled “CIE IIITH - GEN AI SUMMIT 2023 - ANALYTICS GEN AI Startup Showcase,” suggesting a first Gen AI Summit was held in 2023 ahead of the “2.0” follow-up."
+      },
+      {
+        "question": "What was showcased at the 2023 Gen AI Summit's Analytics segment?",
+        "answer": "The 2023 Gen AI Summit's Analytics segment featured a Gen AI Startup Showcase, per CIE's YouTube video title."
+      },
+      {
+        "question": "What is the theme of CIE's Gen AI Summit video series?",
+        "answer": "The theme across CIE's Gen AI Summit videos is showcasing top AI startups and their generative AI applications."
+      },
+      {
+        "question": "How many total Gen AI-related videos appear across CIE's Home tab shelves?",
+        "answer": "Counting overlaps across shelves, at least 5 distinct Gen AI-related videos appear: 4 “Gen AI 2.0 Summit Highlights” videos plus the 2023 Gen AI Summit Analytics Showcase."
+      },
+      {
+        "question": "How many views does the Gen AI 2.0 Summit Highlights video with ID 6KIH3ZX0-tY have?",
+        "answer": "The Gen AI 2.0 Summit Highlights video (video ID 6KIH3ZX0-tY) has 12 views on CIE's YouTube channel, posted about 1 year before the data capture."
+      },
+      {
+        "question": "How many views does the Gen AI 2.0 Summit Highlights video with ID CTr2hSAIzYw have?",
+        "answer": "The Gen AI 2.0 Summit Highlights video (video ID CTr2hSAIzYw) has 30 views on CIE's YouTube channel, posted about 1 year before the data capture."
+      },
+      {
+        "question": "How many views does the Gen AI 2.0 Summit Highlights video with ID tDooSFPQqeY have?",
+        "answer": "The Gen AI 2.0 Summit Highlights video (video ID tDooSFPQqeY) has 14 views on CIE's YouTube channel, posted about 1 year before the data capture."
+      },
+      {
+        "question": "How many views does the Gen AI 2.0 Summit Highlights video with ID ZvrqpPDWbEs have?",
+        "answer": "The Gen AI 2.0 Summit Highlights video (video ID ZvrqpPDWbEs) has 19 views on CIE's YouTube channel, posted about 1 year before the data capture."
+      },
+      {
+        "question": "How many views does the 2023 Gen AI Summit Analytics Showcase video have?",
+        "answer": "“CIE IIITH - GEN AI SUMMIT 2023 - ANALYTICS GEN AI Startup Showcase” has 26 views, posted about 2 years before the data capture."
+      }
+    ],
+    "Other Notable Videos": [
+      {
+        "question": "What video marks CIE's 16th anniversary?",
+        "answer": "“Celebrated 16 Years of #Deeptech #Innovation with CIE IIIT-H” is a video on CIE's YouTube channel marking the centre's 16th year, posted about 1 year before the data capture."
+      },
+      {
+        "question": "Is there a Short marking CIE's 16-year anniversary too?",
+        "answer": "Yes, a YouTube Short titled “CIE IIIT Hyderabad Celebrates 16 Years of Deeptech Innovation” also appears on the channel, with 65 views."
+      },
+      {
+        "question": "What panel discussion on computer vision appears on CIE's channel?",
+        "answer": "“Computer Vision & AI in Retail, Tech and Manufacturing - Panel Discussion” is featured on CIE's YouTube channel."
+      },
+      {
+        "question": "What video introduces CIE's XR programming?",
+        "answer": "“XR Paving the way to Metaverse - Introduction” is a video on CIE's YouTube channel introducing its XR-related programming."
+      },
+      {
+        "question": "What video documents the formal launch of AIC-IIITH?",
+        "answer": "“The T-Social Impact Confluence and the formal launch of AIC-IIITH Incubator” is a streamed video on CIE's YouTube channel documenting AIC-IIITH's formal launch."
+      },
+      {
+        "question": "Was the AIC-IIITH launch video live-streamed?",
+        "answer": "Yes, the video is marked as “Streamed 5 years ago,” indicating it was originally a livestream of the launch event."
+      },
+      {
+        "question": "What video features Ganapathy Venugopal and Prof. Ramesh Loganathan?",
+        "answer": "“Starting a Deeptech Startup | Ganapathy Venugopal in conversation with Prof. Ramesh Loganathan” features this conversation on CIE's YouTube channel."
+      },
+      {
+        "question": "What video discusses scaling a MedTech startup?",
+        "answer": "“How to Scale a MedTech Startup | Dr. Ramesh Byrapaneni in conversation with Dr. Sonali Khanra” covers this topic on CIE's YouTube channel."
+      },
+      {
+        "question": "Who is Dr. Ramesh Byrapaneni, per CIE's YouTube content?",
+        "answer": "Dr. Ramesh Byrapaneni appears in a CIE YouTube conversation with Dr. Sonali Khanra on how to scale a MedTech startup."
+      },
+      {
+        "question": "What is Episode 1 of CIE's funding-focused video series?",
+        "answer": "“Ep 1: Early Stage Funding Avenues | CIE IIIT Hyderabad” is the first episode of a CIE YouTube series on early-stage funding avenues."
+      },
+      {
+        "question": "Does CIE's YouTube channel cover early-stage funding topics?",
+        "answer": "Yes, its “Early Stage Funding Avenues” episode series addresses this, starting with Episode 1."
+      },
+      {
+        "question": "What does the Computer Vision & AI in Retail panel discussion cover?",
+        "answer": "It is a panel discussion covering computer vision and AI applications across retail, technology, and manufacturing, featured on CIE's YouTube channel."
+      },
+      {
+        "question": "How many views does “Celebrated 16 Years of #Deeptech #Innovation with CIE IIIT-H” have on CIE's channel?",
+        "answer": "“Celebrated 16 Years of #Deeptech #Innovation with CIE IIIT-H” has 206 views, posted 1 year ago."
+      },
+      {
+        "question": "How many views does “Computer Vision & AI in Retail, Tech and Manufacturing - Panel Discussion” have on CIE's channel?",
+        "answer": "“Computer Vision & AI in Retail, Tech and Manufacturing - Panel Discussion” has 73 views, posted 3 years ago."
+      },
+      {
+        "question": "How many views does “XR Paving the way to Metaverse - Introduction” have on CIE's channel?",
+        "answer": "“XR Paving the way to Metaverse - Introduction” has 33 views, posted 3 years ago."
+      },
+      {
+        "question": "How many views does “The T-Social Impact Confluence and the formal launch of AIC-IIITH Incubator” have on CIE's channel?",
+        "answer": "“The T-Social Impact Confluence and the formal launch of AIC-IIITH Incubator” has 344 views, posted Streamed 5 years ago."
+      },
+      {
+        "question": "How many views does “Starting a Deeptech Startup | Ganapathy Venugopal in conversation with Prof.Ramesh Loganathan” have on CIE's channel?",
+        "answer": "“Starting a Deeptech Startup | Ganapathy Venugopal in conversation with Prof.Ramesh Loganathan” has 157 views, posted 5 years ago."
+      },
+      {
+        "question": "How many views does “How to Scale a MedTech Startup | Dr. Ramesh Byrapaneni in conversation with Dr. Sonali Khanra” have on CIE's channel?",
+        "answer": "“How to Scale a MedTech Startup | Dr. Ramesh Byrapaneni in conversation with Dr. Sonali Khanra” has 245 views, posted 5 years ago."
+      },
+      {
+        "question": "How many views does “Ep 1: Early Stage Funding Avenues | CIE IIIT Hyderabad” have on CIE's channel?",
+        "answer": "“Ep 1: Early Stage Funding Avenues | CIE IIIT Hyderabad” has 93 views, posted 1 year ago."
+      },
+      {
+        "question": "Which video on CIE's channel has the highest view count among those captured?",
+        "answer": "“Setting Up a #Startup Incubator” (FASTstart series opener) has the highest view count captured, at 811 views."
+      },
+      {
+        "question": "Which video on CIE's channel has the lowest view count among those captured?",
+        "answer": "One of the “Gen AI 2.0 Summit Highlights” videos (video ID 6KIH3ZX0-tY) has the lowest view count captured, at 12 views."
+      },
+      {
+        "question": "What is the oldest content captured on CIE's channel by relative age?",
+        "answer": "The Founder's Insight episodes with Siva (Indriyn) and KK (Apxor) are the oldest captured, each listed as posted 6 years ago."
+      },
+      {
+        "question": "What is the most recently posted content captured on CIE's channel?",
+        "answer": "The Gen AI 2.0 Summit Highlights videos and the “Early Stage Funding Avenues” and “16 Years” videos are the most recently posted among those captured, each listed as about 1 year ago."
+      }
+    ],
+    "Shorts": [
+      {
+        "question": "What YouTube Shorts does CIE post?",
+        "answer": "CIE's Shorts shelf includes “CIE IIIT Hyderabad Celebrates 16 Years of Deeptech Innovation,” “News Letter March 2024,” and “MedTech Jargon.”"
+      },
+      {
+        "question": "What does CIE's “News Letter March 2024” Short cover?",
+        "answer": "The Short titled “News Letter March 2024” is a short-form video summary tied to CIE's March 2024 newsletter, with 42 views."
+      },
+      {
+        "question": "What does CIE's “MedTech Jargon” Short cover?",
+        "answer": "The Short titled “MedTech Jargon” appears to explain MedTech terminology in a short-form video, with 26 views."
+      },
+      {
+        "question": "How many views does CIE's 16-year anniversary Short have?",
+        "answer": "CIE's “Celebrates 16 Years of Deeptech Innovation” Short has 65 views."
+      }
+    ],
+    "People Featured on the Channel": [
+      {
+        "question": "Who is Rishikesh Kumar, according to CIE's YouTube channel?",
+        "answer": "Rishikesh Kumar is founder of XTraliving, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "Who is Anis Fatima, according to CIE's YouTube channel?",
+        "answer": "Anis Fatima is founder of Pistar, featured in an NTV Business interview discussing sensor mat technology."
+      },
+      {
+        "question": "Who is Rajaguru Nathan, according to CIE's YouTube channel?",
+        "answer": "Rajaguru Nathan is Director of Astromeda, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "Who is Thomas David, according to CIE's YouTube channel?",
+        "answer": "Thomas David is Founder and CEO of Hydroverse, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "Who is Pavan Reddy, according to CIE's YouTube channel?",
+        "answer": "Pavan Reddy is CEO and Founder of Neuralsync, an IIIT-Hyderabad research-translated startup, featured in an exclusive interview on CIE's channel."
+      },
+      {
+        "question": "Who is Mohit Gulati, according to CIE's YouTube channel?",
+        "answer": "Mohit Gulati is featured in the Fire Up! episode on the gig economy and the blur between business innovation and talent models."
+      },
+      {
+        "question": "Who is Ganapathy Venugopal, according to CIE's YouTube channel?",
+        "answer": "Ganapathy Venugopal is featured in conversation with Prof. Ramesh Loganathan on starting a deep-tech startup."
+      },
+      {
+        "question": "Who is Dr. Ramesh Byrapaneni, according to CIE's YouTube channel?",
+        "answer": "Dr. Ramesh Byrapaneni is featured in conversation with Dr. Sonali Khanra on how to scale a MedTech startup."
+      },
+      {
+        "question": "Who is Dr. Sonali Khanra, according to CIE's YouTube channel?",
+        "answer": "Dr. Sonali Khanra is featured alongside Dr. Ramesh Byrapaneni discussing MedTech startup scaling; also listed as a CIE Resident Mentor."
+      },
+      {
+        "question": "What role does Rishikesh Kumar play in CIE's video content?",
+        "answer": "In CIE's video content, Rishikesh Kumar is founder of XTraliving, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "What role does Anis Fatima play in CIE's video content?",
+        "answer": "In CIE's video content, Anis Fatima is founder of Pistar, featured in an NTV Business interview discussing sensor mat technology."
+      },
+      {
+        "question": "What role does Rajaguru Nathan play in CIE's video content?",
+        "answer": "In CIE's video content, Rajaguru Nathan is Director of Astromeda, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "What role does Thomas David play in CIE's video content?",
+        "answer": "In CIE's video content, Thomas David is Founder and CEO of Hydroverse, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "What role does Pavan Reddy play in CIE's video content?",
+        "answer": "In CIE's video content, Pavan Reddy is CEO and Founder of Neuralsync, an IIIT-Hyderabad research-translated startup, featured in an exclusive interview on CIE's channel."
+      },
+      {
+        "question": "What role does Mohit Gulati play in CIE's video content?",
+        "answer": "In CIE's video content, Mohit Gulati is featured in the Fire Up! episode on the gig economy and the blur between business innovation and talent models."
+      },
+      {
+        "question": "What role does Ganapathy Venugopal play in CIE's video content?",
+        "answer": "In CIE's video content, Ganapathy Venugopal is featured in conversation with Prof. Ramesh Loganathan on starting a deep-tech startup."
+      },
+      {
+        "question": "What role does Dr. Ramesh Byrapaneni play in CIE's video content?",
+        "answer": "In CIE's video content, Dr. Ramesh Byrapaneni is featured in conversation with Dr. Sonali Khanra on how to scale a MedTech startup."
+      },
+      {
+        "question": "What role does Dr. Sonali Khanra play in CIE's video content?",
+        "answer": "In CIE's video content, Dr. Sonali Khanra is featured alongside Dr. Ramesh Byrapaneni discussing MedTech startup scaling; also listed as a CIE Resident Mentor."
+      }
+    ],
+    "Startups From Channel Data": [
+      {
+        "question": "What is Neuralsync?",
+        "answer": "Neuralsync is an IIIT-Hyderabad research-translated startup; its CEO and Founder, Pavan Reddy, was featured in an exclusive interview on CIE's YouTube channel."
+      },
+      {
+        "question": "Is Neuralsync a research-translated startup?",
+        "answer": "Yes, CIE's YouTube channel specifically describes Neuralsync as “IIIT Hyderabad's research translated startup.”"
+      },
+      {
+        "question": "What is IPhipi?",
+        "answer": "IPhipi is a startup providing AI technologies to smart products, featured in an NTV Business interview on CIE's YouTube channel discussing the future of AI."
+      },
+      {
+        "question": "What is XTraliving?",
+        "answer": "XTraliving is a startup founded by Rishikesh Kumar, featured in an NTV Business exclusive interview on CIE's YouTube channel."
+      },
+      {
+        "question": "What is Vyomik Drones?",
+        "answer": "Vyomik Drones is a startup providing drone services for the agricultural industry in Telangana, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "What is Pistar?",
+        "answer": "Pistar is a startup that makes sensor mat technology, founded by Anis Fatima, featured in an NTV Business interview on CIE's channel."
+      },
+      {
+        "question": "What is Hydroverse?",
+        "answer": "Hydroverse is a startup founded and led by CEO Thomas David, featured in an NTV Business exclusive interview on CIE's channel."
+      },
+      {
+        "question": "What is Chrogene Aarogyam Biotech Pvt Ltd?",
+        "answer": "Chrogene Aarogyam Biotech Pvt Ltd is a biotech company whose work on sickle cell eradication among tribal communities was covered in an NTV Business video on CIE's channel."
+      }
+    ]
+  }
+}

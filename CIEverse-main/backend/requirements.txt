@@ -1,0 +1,9 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+langchain-ollama>=0.0.1
+langchain-community>=0.0.10
+langchain>=0.1.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+python-dotenv>=1.0.0
+python-multipart>=0.0.6
